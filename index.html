@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Persecuted Christians – Global Violence Tracker</title>
+  <title>Jeremiah Project – Heartbreak about acts of violence against Christians worldwide</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✝️</text></svg>">
 </head>
 <body>
   <header>
     <div class="container">
-      <h1>✝️ Persecuted Christians</h1>
-      <p class="subtitle">Highlighting acts of violence against Christians around the world<br>Sources: X (Twitter) posts, Open Doors, ICC, local journalists</p>
+      <h1>Jeremiah Project</h1>
+      <p class="subtitle">Heartbreak about acts of violence against Christians worldwide<br>Sources: X (Twitter) posts, Open Doors, ICC, local journalists</p>
       <div class="stats-bar" id="statsBar">Loading stats...</div>
       <div class="last-updated" id="lastUpdated">Loading data...</div>
     </div>
@@ -25,8 +24,9 @@
 
     <section>
       <h2>📋 All Reported Incidents</h2>
-      <p class="note">Scroll down for more. Data is embedded so it works from OneDrive.</p>
+      <p class="note">Scroll down to load older reports.</p>
       <div id="allFeed" class="feed"></div>
+      <div id="feedSentinel" aria-hidden="true" style="height:1px;"></div>
       <div id="loader" class="loader" style="display:none;">Loading more...</div>
       <div id="endMessage" class="end-message" style="display:none;">You've reached the end of current reports.</div>
     </section>
@@ -34,7 +34,7 @@
 
   <footer>
     <div class="container">
-      <p>Data compiled from public X posts and reports by Open Doors, International Christian Concern, and local journalists. Always verify primary sources. This is a static site for OneDrive sharing — update data.json to refresh content.</p>
+      <p>Data compiled from public X posts and reports by Open Doors, International Christian Concern, and local journalists. Always verify primary sources.</p>
       <p>Last page load: <span id="loadTime"></span></p>
     </div>
   </footer>

@@ -1,30 +1,29 @@
-# Persecuted Christians Tracker
+# Jeremiah Project
 
-A simple static website that highlights acts of violence against Christians worldwide, drawing from X (Twitter) posts and reports by organizations like Open Doors and International Christian Concern.
+Heartbreak about acts of violence against Christians worldwide. A simple static website that highlights acts of violence against Christians worldwide, drawing from X (Twitter) posts and reports by organizations like Open Doors and International Christian Concern.
 
-## How to use (OneDrive)
+## Hosting
 
-1. Download or copy the entire folder (`index.html`, `style.css`, `script.js`, `data.json`, and this README).
-2. Upload the folder to a shared OneDrive location.
-3. Users open `index.html` in a browser (or share the link if OneDrive allows direct HTML viewing).
+The site is hosted on GitHub Pages: https://lijujgeorge.github.io/persecuted-christians/
 
-## Auto-refresh
+Pushing changes to the `main` branch of this repository republishes the site automatically.
 
-- Every time the page loads, it fetches `data.json` with a cache-busting query string.
-- To update content: edit or replace `data.json` with newer incidents. On next page load, users see the fresh data.
-- For more frequent updates, you can manually refresh the JSON or use a simple automation (e.g., a bot that overwrites data.json periodically).
+## Updating content
+
+- Incident data is embedded in `script.js` (the `DATA` object), so no fetch is needed. `data.json` is kept as a matching copy.
+- To update content, edit the `DATA` object in `script.js` (and keep `data.json` in sync), then commit and push.
 
 ## Infinite scroll
 
-- The page loads recent items first, then more as the user scrolls down.
-- All data is client-side from the single JSON file.
+- The page loads the newest reports first, then older reports as the user scrolls down.
+- All data is client-side, embedded in `script.js`.
 
 ## Updating data.json
 
 Structure is straightforward. Add new objects to the `"incidents"` array. Set `"isRecent": true` for items within the last ~24 hours to highlight them at the top.
 
 Example fields:
-- date, location, title, summary, source, url, isRecent (boolean), region
+- date, location, title, summary, source, url, isRecent (boolean), region, flag (emoji)
 
 ## Disclaimer
 
