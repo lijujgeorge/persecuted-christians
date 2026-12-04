@@ -19,7 +19,9 @@ const DATA = {
       "url": "https://x.com/masskeemz/status/2128933385234153921",
       "isRecent": true,
       "region": "Africa",
-      "flag": "🇳🇬"
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
     },
     {
       "id": 2,
@@ -31,7 +33,9 @@ const DATA = {
       "url": "https://x.com/EvangelistEbub2/status/2128913482556825957",
       "isRecent": true,
       "region": "Africa",
-      "flag": "🇳🇬"
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
     },
     {
       "id": 3,
@@ -43,7 +47,9 @@ const DATA = {
       "url": "https://x.com/PersecutedSave/status/2128944081577631946",
       "isRecent": true,
       "region": "Africa",
-      "flag": "🇳🇬"
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
     },
     {
       "id": 4,
@@ -55,7 +61,9 @@ const DATA = {
       "url": "https://www.catholicworldreport.com/2026/12/04/malawian-priest-found-dead-outside-church-in-south-africa-in-suspected-attack/",
       "isRecent": true,
       "region": "Africa",
-      "flag": "🇿🇦"
+      "flag": "🇿🇦",
+      "countryCode": "za",
+      "country": "South Africa"
     },
     {
       "id": 5,
@@ -67,7 +75,9 @@ const DATA = {
       "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
       "isRecent": false,
       "region": "Africa",
-      "flag": "🇳🇬"
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
     },
     {
       "id": 6,
@@ -79,7 +89,9 @@ const DATA = {
       "url": "https://en.wikipedia.org/wiki/Mar_Elias_Church_attack",
       "isRecent": false,
       "region": "Middle East",
-      "flag": "🇸🇾"
+      "flag": "🇸🇾",
+      "countryCode": "sy",
+      "country": "Syria"
     },
     {
       "id": 7,
@@ -91,7 +103,9 @@ const DATA = {
       "url": "https://www.opendoors.org/",
       "isRecent": false,
       "region": "Africa",
-      "flag": "🇳🇬"
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
     },
     {
       "id": 8,
@@ -103,7 +117,9 @@ const DATA = {
       "url": "https://www.opendoors.org/en-US/persecution/countries/",
       "isRecent": false,
       "region": "Global",
-      "flag": "🌍"
+      "flag": "🌍",
+      "countryCode": "",
+      "country": "Global"
     },
     {
       "id": 9,
@@ -115,7 +131,9 @@ const DATA = {
       "url": "https://acninternational.org/",
       "isRecent": false,
       "region": "Asia",
-      "flag": "🇮🇳"
+      "flag": "🇮🇳",
+      "countryCode": "in",
+      "country": "India"
     },
     {
       "id": 10,
@@ -127,7 +145,9 @@ const DATA = {
       "url": "https://www.opendoors.org/",
       "isRecent": false,
       "region": "Asia",
-      "flag": "🇰🇵"
+      "flag": "🇰🇵",
+      "countryCode": "kp",
+      "country": "North Korea"
     }
   ]
 };
@@ -180,6 +200,16 @@ function parseDate(str) {
   return Number.isFinite(t) ? t : null;
 }
 
+// Flag images (Windows doesn't render regional-indicator flag emoji)
+function flagHtml(item) {
+  const code = (item.countryCode || '').toLowerCase();
+  if (!/^[a-z]{2}$/.test(code)) {
+    return `<span class="flag-emoji" title="${item.country || 'Global'}">🌍</span>`;
+  }
+  const name = item.country || code.toUpperCase();
+  return `<img class="flag" src="https://flagcdn.com/24x18/${code}.png" srcset="https://flagcdn.com/48x36/${code}.png 2x" width="24" height="18" alt="${name}" title="${name}" loading="lazy">`;
+}
+
 function renderRecent() {
   const recent = allIncidents.filter(i => i.isRecent);
   const section = document.getElementById('recentSection');
@@ -197,7 +227,7 @@ function renderRecent() {
 function createCard(item, isRecentCard = false) {
   return `
     <article class="card ${isRecentCard ? 'recent' : ''}">
-      <div class="meta"><span class="flag">${item.flag || '🌍'}</span> ${item.date} · ${item.location} · ${item.region}</div>
+      <div class="meta">${flagHtml(item)} ${item.date} · ${item.location} · ${item.region}</div>
       <h3>${item.title}</h3>
       <p class="summary">${item.summary}</p>
       <a class="source-link" href="${item.url}" target="_blank" rel="noopener">Source: ${item.source} →</a>
@@ -208,7 +238,7 @@ function createCard(item, isRecentCard = false) {
 function createFeedItem(item) {
   return `
     <article class="feed-item">
-      <div class="meta"><span class="flag">${item.flag || '🌍'}</span> ${item.date} · ${item.location} · ${item.region}</div>
+      <div class="meta">${flagHtml(item)} ${item.date} · ${item.location} · ${item.region}</div>
       <h3>${item.title}</h3>
       <p class="summary">${item.summary}</p>
       <a class="source-link" href="${item.url}" target="_blank" rel="noopener">Source: ${item.source} →</a>

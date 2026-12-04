@@ -136,3 +136,6 @@ footer {
   h1 { font-size: 1.7rem; }
   .cards-grid { grid-template-columns: 1fr; }
 }
+
+.flag{vertical-align:-3px;margin-right:6px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
+.flag-emoji{margin-right:6px}
