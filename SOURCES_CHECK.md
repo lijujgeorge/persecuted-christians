@@ -1,14 +1,13 @@
 # Sources check
 
-Checked 2026-12-04 (America/Los_Angeles, ~2:30 PM PT) with `curl -sL` (desktop browser User-Agent).
-Every new incident (#11-#42) was opened and read this session to confirm it describes the incident.
-Incidents #1-#10 are the original entries; #2 was removed as a duplicate of #1 (same Dec. 4 Plateau/Jos attacks).
+Checked 2026-12-06 evening (America/Los_Angeles) with `curl -sL` (desktop browser User-Agent), after a refresh that added incidents #43-#45 and updated #1 and #4.
+Every new or updated incident was opened and read this session to confirm it describes the incident.
 
 | id | country | date | HTTP | URL | note |
 |---|---|---|---|---|---|
-| 1 | Nigeria | 2026-12-04 | 200 | https://x.com/masskeemz/status/2128933385234153921 |  |
+| 1 | Nigeria | 2026-12-03 | 200 | https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98 | Updated Dec 6-7 2026 from Al Jazeera, Channels TV, NCR and The News Chronicle (all opened this session). |
 | 3 | Nigeria | 2026-12-03 | 200 | https://x.com/PersecutedSave/status/2128944081577631946 |  |
-| 4 | South Africa | 2026-12-04 | 200 | https://www.catholicworldreport.com/2026/12/04/malawian-priest-found-dead-outside-church-in-south-africa-in-suspected-attack/ |  |
+| 4 | South Africa | 2026-11-29 | 200 | https://www.catholicworldreport.com/2026/12/04/malawian-priest-found-dead-outside-church-in-south-africa-in-suspected-attack/ | Details confirmed Dec 6 2026 from Catholic World Report / ACI Africa and EWTN News (opened this session). |
 | 5 | Nigeria | 2026-11-25 | 200 | https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/ |  |
 | 6 | Syria | 2025-06-22 | 200 | https://en.wikipedia.org/wiki/Mar_Elias_Church_attack |  |
 | 7 | Nigeria | 2025-06 | 200 | https://www.opendoors.org/ |  |
@@ -37,13 +36,16 @@ Incidents #1-#10 are the original entries; #2 was removed as a duplicate of #1 (
 | 30 | Nigeria | 2026-10-04 | 200 | https://morningstarnews.org/2026/10/six-christians-slain-over-weekend-in-central-nigeria/ |  |
 | 31 | Colombia | 2026-10-07 | 200 | https://www.christianpost.com/news/colombian-pastor-murdered-by-members-of-gang-he-evangelized.html |  |
 | 32 | Pakistan | 2026-10-09 | 200 | https://www.ucanews.com/news/5-held-in-mob-attack-over-blasphemy-claims-in-pakistan/115733 |  |
-| 33 | Kenya | 2026-10-19 | 429 | https://www.nysun.com/article/al-shabab-names-christians-as-targets-in-kenya-borrowing-a-page-from-isis | curl rate-limited (429); page opened via WebFetch (200) and confirms the Oct. 19 Baure claim |
+| 33 | Kenya | 2026-10-19 | 429 | https://www.nysun.com/article/al-shabab-names-christians-as-targets-in-kenya-borrowing-a-page-from-isis | curl rate-limited (429); page opened via WebFetch in an earlier session and confirms the Oct. 19 Baure claim |
 | 34 | Jordan | 2026-10-23 | 200 | https://www.thenationalnews.com/news/mena/2026/11/29/jordan-court-upholds-death-sentences-for-three-men-over-deadly-church-attack/ |  |
 | 35 | Ethiopia | 2026-10-24 | 200 | https://persecution.org/2026/10/28/60-orthodox-christians-killed-in-ethiopia/ |  |
 | 36 | Nigeria | 2026-11-02 | 200 | https://morningstarnews.org/2026/11/children-among-the-dead-after-kidnapping-in-nigeria/ |  |
 | 37 | DR Congo | 2026-11-06 | 200 | https://www.catholicworldreport.com/2026/11/22/at-least-140-christians-killed-in-two-weeks-in-the-democratic-republic-of-congo/ |  |
-| 38 | Myanmar | 2026-11-22 | 000 | https://mmspringrevolution.org/2026/11/25/one-woman-killed-six-injured-in-junta-airstrike-on-church-in-karen-state/ | curl blocked/timed out (000/202 bot check); page opened via WebFetch (200) and confirms the Nov. 22 church airstrike |
-| 39 | Philippines | 2026-11-29 | 403 | https://newsinfo.inquirer.net/2349268/pastor-companion-hurt-as-gunmen-fire-at-van-in-north-cotabato | curl blocked (403); page opened via WebFetch (200) and confirms the Nov. 29 shooting at the pastor's van |
+| 38 | Myanmar | 2026-11-22 | 000 | https://mmspringrevolution.org/2026/11/25/one-woman-killed-six-injured-in-junta-airstrike-on-church-in-karen-state/ | curl may be blocked; page opened via WebFetch in an earlier session and confirms the Nov. 22 church airstrike |
+| 39 | Philippines | 2026-11-29 | 200 | https://newsinfo.inquirer.net/2349268/pastor-companion-hurt-as-gunmen-fire-at-van-in-north-cotabato | curl may be blocked (403); page opened via WebFetch in an earlier session and confirms the Nov. 29 shooting at the pastor's van |
 | 40 | Cameroon | 2026-11-30 | 200 | https://tvpworld.com/96877006/polish-priest-przemyslaw-szewczyk-killed-in-cameroon-prosecutors-open-probe |  |
 | 41 | Mozambique | 2026-11 | 200 | https://acninternational.org/more-christians-beheaded-in-mozambique/ |  |
 | 42 | Germany | 2026-12-04 | 200 | https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1747765.php |  |
+| 43 | Nigeria | 2026-12-01 | 200 | https://www.barnabasaid.org/us/news/christian-killed-and-church-burned-down-in-borno-state-nigeria/ | Barnabas Aid and EYN News opened this session (both 200). |
+| 44 | West Bank | 2026-12-01 | 200 | https://persecution.org/2026/12/01/israeli-settlers-vandalize-churches-in-west-bank-during-advent/ | ICC and Al Jazeera opened this session (both 200). AP and The Guardian returned 403 to curl. |
+| 45 | Nigeria | 2026-11-24 | 200 | https://eynnews.com/borno-attack-nine-killed-in-fresh-wachirakabi-violence/ | EYN News and Radio Ndarason International opened this session (both 200). |

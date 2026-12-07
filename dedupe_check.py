@@ -27,6 +27,10 @@ def sim(a, b):
 # (Former #2 was removed as a duplicate of #1: same Dec 4 Plateau/Jos attacks; #1's source already cites that video.)
 REVIEWED = {
     (7, 10): "shared generic opendoors.org homepage URL; Yelwata 2025 vs North Korea, different events",
+    (1, 3): "same calendar dates but different states: Barkin Ladi, Plateau vs Borgu, Niger State; separately reported 52-body figures",
+    (1, 43): "Plateau Barkin Ladi attacks vs Payadana, Borno, Dec 1 church burning",
+    (3, 43): "Niger State Borgu attacks vs Payadana, Borno",
+    (43, 45): "same LGA (Askira-Uba) and 7 days apart, but distinct communities and dates: Payadana Dec 1 vs Wachirakabi Nov 24",
 }
 path = sys.argv[1] if len(sys.argv) > 1 else 'data.json'
 inc = json.load(open(path))['incidents']
