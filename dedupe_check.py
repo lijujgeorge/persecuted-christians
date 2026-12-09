@@ -31,6 +31,7 @@ REVIEWED = {
     (1, 43): "Plateau Barkin Ladi attacks vs Payadana, Borno, Dec 1 church burning",
     (3, 43): "Niger State Borgu attacks vs Payadana, Borno",
     (43, 45): "same LGA (Askira-Uba) and 7 days apart, but distinct communities and dates: Payadana Dec 1 vs Wachirakabi Nov 24",
+    (48, 49): "same LGA (Hong, Adamawa), 2 days apart, but distinct communities and dates: Gashala villages Dec 5-6 vs Mbalwaha Dec 8; Daily Trust Dec 9 reports Mbalwaha as a later, separate attack",
 }
 path = sys.argv[1] if len(sys.argv) > 1 else 'data.json'
 inc = json.load(open(path))['incidents']

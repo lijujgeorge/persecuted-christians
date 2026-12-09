@@ -1,13 +1,13 @@
 # Sources check
 
-Checked 2026-12-06 evening (America/Los_Angeles) with `curl -sL` (desktop browser User-Agent), after a refresh that added incidents #43-#45 and updated #1 and #4.
+Re-checked 2026-12-09 (America/Los_Angeles, ~12:20 PM PT) with `curl -sL` (desktop browser User-Agent), after a refresh that added incidents #46-#48 and updated #1 and #4.
 Every new or updated incident was opened and read this session to confirm it describes the incident.
 
 | id | country | date | HTTP | URL | note |
 |---|---|---|---|---|---|
-| 1 | Nigeria | 2026-12-03 | 200 | https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98 | Updated Dec 6-7 2026 from Al Jazeera, Channels TV, NCR and The News Chronicle (all opened this session). |
+| 1 | Nigeria | 2026-12-03 | 200 | https://www.churchinneed.org/nigeria-death-toll-rises-to-134-following-attacks/ | Updated Dec 9 2026: joint JDPC/NEMA/Red Cross report (via ACN) says 134 killed, 155 injured; BYM says 106 as of Dec 7 (CSI, Daily Post). Additional sources: https://www.csi-int.org/news/over-100-killed-by-armed-groups-in-nigerias-plateau-state-despite-warnings/ (200); https://dailypost.ng/2026/12/09/plateau-death-toll-hits-106-as-us-lawmaker-demands-stronger-protection-for-nigerian-christians/ (200); https://premierchristian.news/us/news/article/nigeria-s-tinubu-calls-for-order-and-sanity-as-plateau-attacks-death-toll-surpasses-130 (200) |
 | 3 | Nigeria | 2026-12-03 | 200 | https://x.com/PersecutedSave/status/2128944081577631946 |  |
-| 4 | South Africa | 2026-11-29 | 200 | https://www.catholicworldreport.com/2026/12/04/malawian-priest-found-dead-outside-church-in-south-africa-in-suspected-attack/ | Details confirmed Dec 6 2026 from Catholic World Report / ACI Africa and EWTN News (opened this session). |
+| 4 | South Africa | 2026-11-29 | 200 | https://www.catholicworldreport.com/2026/12/04/malawian-priest-found-dead-outside-church-in-south-africa-in-suspected-attack/ | Updated Dec 9 2026: KZN Daily reports KwaZulu-Natal police opened murder and housebreaking cases. Additional sources: https://kzndaily.news/father-david-dalitso-gowelo-murdered-manguzi-kzn/ (200) |
 | 5 | Nigeria | 2026-11-25 | 200 | https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/ |  |
 | 6 | Syria | 2025-06-22 | 200 | https://en.wikipedia.org/wiki/Mar_Elias_Church_attack |  |
 | 7 | Nigeria | 2025-06 | 200 | https://www.opendoors.org/ |  |
@@ -36,16 +36,21 @@ Every new or updated incident was opened and read this session to confirm it des
 | 30 | Nigeria | 2026-10-04 | 200 | https://morningstarnews.org/2026/10/six-christians-slain-over-weekend-in-central-nigeria/ |  |
 | 31 | Colombia | 2026-10-07 | 200 | https://www.christianpost.com/news/colombian-pastor-murdered-by-members-of-gang-he-evangelized.html |  |
 | 32 | Pakistan | 2026-10-09 | 200 | https://www.ucanews.com/news/5-held-in-mob-attack-over-blasphemy-claims-in-pakistan/115733 |  |
-| 33 | Kenya | 2026-10-19 | 429 | https://www.nysun.com/article/al-shabab-names-christians-as-targets-in-kenya-borrowing-a-page-from-isis | curl rate-limited (429); page opened via WebFetch in an earlier session and confirms the Oct. 19 Baure claim |
+| 33 | Kenya | 2026-10-19 | 429 | https://www.nysun.com/article/al-shabab-names-christians-as-targets-in-kenya-borrowing-a-page-from-isis | curl rate-limited (429); page opened via WebFetch in an earlier session. |
 | 34 | Jordan | 2026-10-23 | 200 | https://www.thenationalnews.com/news/mena/2026/11/29/jordan-court-upholds-death-sentences-for-three-men-over-deadly-church-attack/ |  |
 | 35 | Ethiopia | 2026-10-24 | 200 | https://persecution.org/2026/10/28/60-orthodox-christians-killed-in-ethiopia/ |  |
 | 36 | Nigeria | 2026-11-02 | 200 | https://morningstarnews.org/2026/11/children-among-the-dead-after-kidnapping-in-nigeria/ |  |
 | 37 | DR Congo | 2026-11-06 | 200 | https://www.catholicworldreport.com/2026/11/22/at-least-140-christians-killed-in-two-weeks-in-the-democratic-republic-of-congo/ |  |
-| 38 | Myanmar | 2026-11-22 | 000 | https://mmspringrevolution.org/2026/11/25/one-woman-killed-six-injured-in-junta-airstrike-on-church-in-karen-state/ | curl may be blocked; page opened via WebFetch in an earlier session and confirms the Nov. 22 church airstrike |
-| 39 | Philippines | 2026-11-29 | 200 | https://newsinfo.inquirer.net/2349268/pastor-companion-hurt-as-gunmen-fire-at-van-in-north-cotabato | curl may be blocked (403); page opened via WebFetch in an earlier session and confirms the Nov. 29 shooting at the pastor's van |
+| 38 | Myanmar | 2026-11-22 | 202 | https://mmspringrevolution.org/2026/11/25/one-woman-killed-six-injured-in-junta-airstrike-on-church-in-karen-state/ | curl blocked/timed out; page opened via WebFetch in an earlier session. |
+| 39 | Philippines | 2026-11-29 | 200 | https://newsinfo.inquirer.net/2349268/pastor-companion-hurt-as-gunmen-fire-at-van-in-north-cotabato |  |
 | 40 | Cameroon | 2026-11-30 | 200 | https://tvpworld.com/96877006/polish-priest-przemyslaw-szewczyk-killed-in-cameroon-prosecutors-open-probe |  |
 | 41 | Mozambique | 2026-11 | 200 | https://acninternational.org/more-christians-beheaded-in-mozambique/ |  |
 | 42 | Germany | 2026-12-04 | 200 | https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1747765.php |  |
-| 43 | Nigeria | 2026-12-01 | 200 | https://www.barnabasaid.org/us/news/christian-killed-and-church-burned-down-in-borno-state-nigeria/ | Barnabas Aid and EYN News opened this session (both 200). |
-| 44 | West Bank | 2026-12-01 | 200 | https://persecution.org/2026/12/01/israeli-settlers-vandalize-churches-in-west-bank-during-advent/ | ICC and Al Jazeera opened this session (both 200). AP and The Guardian returned 403 to curl. |
-| 45 | Nigeria | 2026-11-24 | 200 | https://eynnews.com/borno-attack-nine-killed-in-fresh-wachirakabi-violence/ | EYN News and Radio Ndarason International opened this session (both 200). |
+| 43 | Nigeria | 2026-12-01 | 200 | https://www.barnabasaid.org/us/news/christian-killed-and-church-burned-down-in-borno-state-nigeria/ |  |
+| 44 | West Bank | 2026-12-01 | 200 | https://persecution.org/2026/12/01/israeli-settlers-vandalize-churches-in-west-bank-during-advent/ |  |
+| 45 | Nigeria | 2026-11-24 | 200 | https://eynnews.com/borno-attack-nine-killed-in-fresh-wachirakabi-violence/ |  |
+| 46 | India | 2026-12-06 | 200 | https://www.ucanews.com/news/hindu-mobs-target-church-school-in-indias-west-bengal/116600 | UCA News and ChristianToday India opened this session. Additional sources: https://www.christiantoday.co.in/news/siliguri-church-says-mob-mocked-holy-communion-and-damaged-its-cross.html (200) |
+| 47 | Pakistan | 2026-12-05 | 200 | https://www.lifesitenews.com/news/muslim-mob-in-pakistan-attacks-christians-tries-to-seize-worship-space/ | LifeSiteNews opened this session. |
+| 48 | Nigeria | 2026-12-06 | 200 | https://truthnigeria.com/2026/12/the-week-killings-continue-in-christian-villages-across-northern-nigeria/ | TruthNigeria and The Guardian Nigeria opened this session. Additional sources: https://guardian.ng/news/nigeria/metro/terrorists-raid-communities-kill-seven-abduct-six-in-adamawa/ (200) |
+| 49 | Nigeria | 2026-12-08 | 200 | https://dailytrust.com/boko-haram-kills-14-in-adamawa/ | Added Dec 9 2026. Daily Trust (chairman: 14 killed, 9-year-old girl abducted, 40+ houses razed), TruthNigeria Dec 9 (local accounts: 20 killed, largest church destroyed, pregnant woman burned alive; EYN/CAN clergy describe Hong LGA communities as Christian), Fact Check News and TGNews (EYN president at mass burial) opened this session. Additional sources: https://truthnigeria.com/2026/12/war-on-christmas-in-northeast-nigeria/ (200); https://factchecknews.com.ng/2026/12/09/adamawa-assembly-speaker-attends-mass-burial-of-boko-haram-victims-balwaha/ (200); https://tgnews.com.ng/adamawa-speaker-eyn-president-visit-attack-hit-mbalwaha-attend-mass-burial-of-14-victims/ (200); https://thecabal.ng/13-feared-dead-as-boko-haram-attacks-balwaha-community-in-adamawa/ (200) |
+| 50 | Pakistan | 2026-12-01 | 200 | https://www.lifesitenews.com/news/3-year-old-christian-girl-killed-during-armed-attack-in-pakistan/ | Added Dec 9 2026. LifeSiteNews and Worthy News opened this session. Additional sources: https://www.worthynews.com/119552-christian-girl-killed-in-shooting-in-pakistans-punjab-province-worthy-news-investigation (200) |
