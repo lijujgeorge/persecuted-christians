@@ -1,4 +1,4 @@
-# Jeremiah Project
+# #TrulyBlessed
 
 Heartbreak about acts of violence against Christians worldwide. A simple static website that highlights acts of violence against Christians worldwide, drawing from X (Twitter) posts and reports by organizations like Open Doors and International Christian Concern.
 
