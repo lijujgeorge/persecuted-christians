@@ -139,3 +139,12 @@ footer {
 
 .flag{vertical-align:-3px;margin-right:6px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
 .flag-emoji{margin-right:6px}
+
+/* Verse under the site heading */
+.verse { margin: 4px auto 14px; max-width: 640px; padding: 0 8px; text-align: center; }
+.verse blockquote { font-style: italic; font-size: 1.05rem; line-height: 1.5; color: var(--text); margin: 0; }
+.verse figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 4px; }
+@media (max-width: 600px) {
+  .verse blockquote { font-size: 0.98rem; }
+  .verse figcaption { font-size: 0.8rem; }
+}
