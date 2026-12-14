@@ -1,7 +1,7 @@
 // Embedded data so the site works anywhere (no fetch of data.json needed).
 // Keep in sync with data.json.
 const DATA = {
-  "lastUpdated": "2026-12-10T17:07:32Z",
+  "lastUpdated": "2026-12-14T21:59:03Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -14,8 +14,8 @@ const DATA = {
       "date": "2026-12-03",
       "location": "Barkin Ladi Local Government Area, Plateau State, Nigeria",
       "title": "Death toll in Barkin Ladi village attacks rises to 106-134",
-      "summary": "Coordinated attacks on Berom communities in Barkin Ladi began the night of Dec. 3 and continued through Friday, Dec. 4. A joint humanitarian report by the Justice, Development and Peace Commission (JDPC) in Jos, Nigeria's National Emergency Management Agency (NEMA) and the Nigerian Red Cross Society, received by Aid to the Church in Need, put the toll at 134 killed and 155 injured, with more than 2,000 displaced across 10 rural communities. The Berom Youth Moulders Association said 106 had been killed as of Dec. 7, after eight more bodies were recovered, and that 11 people remained missing; 98 victims were buried in a mass ceremony on Dec. 6. Among the dead was Christian schoolteacher Belle Julius, who had appealed on Facebook for more security in Ex-land (Gindi Akwati) hours earlier. Also among the dead was Rev. Stephen Nuhu of the Church of Christ in Nations (COCIN), who was burned to death in his official residence in Ex-land in broad daylight, according to Christian Solidarity Worldwide (CSW) Nigeria. The association identified the attackers as Fulani militants, while Al Jazeera reported that responsibility was not immediately clear. President Bola Tinubu has ordered an investigation and the deployment of more troops.",
-      "source": "Aid to the Church in Need; Christian Solidarity International; International Christian Concern; Premier Christian News; The News Chronicle; Christian Solidarity Worldwide",
+      "summary": "Coordinated attacks on Berom communities in Barkin Ladi began the night of Dec. 3 and continued through Friday, Dec. 4. A joint humanitarian report by the Justice, Development and Peace Commission (JDPC) in Jos, Nigeria's National Emergency Management Agency (NEMA) and the Nigerian Red Cross Society, received by Aid to the Church in Need, put the toll at 134 killed and 155 injured, with more than 2,000 displaced across 10 rural communities. The Berom Youth Moulders Association said 106 had been killed as of Dec. 7, after eight more bodies were recovered, and that 11 people remained missing; 98 victims were buried in a mass ceremony on Dec. 6. Among the dead was Christian schoolteacher Belle Julius, who had appealed on Facebook for more security in Ex-land (Gindi Akwati) hours earlier. Also among the dead was Rev. Stephen Nuhu of the Church of Christ in Nations (COCIN), who was burned to death in his official residence in Ex-land in broad daylight, according to Christian Solidarity Worldwide (CSW) Nigeria. Christian Daily International-Morning Star News reported on Dec. 14 that a second pastor, Gwong Guda Dakim of COCIN, who was ministering in Gashish District, was also killed in the Dec. 2-6 attacks, citing his colleagues in ministry. The association identified the attackers as Fulani militants, while Al Jazeera reported that responsibility was not immediately clear. President Bola Tinubu has ordered an investigation and the deployment of more troops.",
+      "source": "Aid to the Church in Need; Christian Solidarity International; International Christian Concern; Premier Christian News; The News Chronicle; Christian Solidarity Worldwide; Christian Daily International-Morning Star News",
       "url": "https://www.churchinneed.org/nigeria-death-toll-rises-to-134-following-attacks/",
       "isRecent": false,
       "region": "Africa",
@@ -675,7 +675,7 @@ const DATA = {
       "summary": "Suspected Boko Haram fighters attacked Mbalwaha in Hong LGA, Adamawa State, on Tuesday, Dec. 8. The Hong LGA chairman, Dr. Sa'ad Aliyu Yerima, told Daily Trust that 14 people were killed, four were injured, a nine-year-old girl was abducted, and more than 40 houses, business premises and food stores were razed; The Guardian Nigeria reported more than 50 houses, including a church, set ablaze; The Cabal cited a resident who said 13 bodies had been recovered. TruthNigeria, citing local accounts, reported 20 killed and said the attackers destroyed the largest church in the area and burned a pregnant woman alive. The president of the Church of the Brethren in Nigeria (EYN), Rev. Daniel YC Mbaya, joined the Speaker of the Adamawa State House of Assembly at a mass burial for the victims on Dec. 9. TruthNigeria reported that local clergy and residents describe the Hong LGA raids as targeting Christian settlements.",
       "source": "Daily Trust; TruthNigeria; Fact Check News; TGNews; The Cabal; The Guardian Nigeria",
       "url": "https://dailytrust.com/boko-haram-kills-14-in-adamawa/",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Africa",
       "flag": "🇳🇬",
       "countryCode": "ng",
@@ -694,6 +694,34 @@ const DATA = {
       "flag": "🇵🇰",
       "countryCode": "pk",
       "country": "Pakistan"
+    },
+    {
+      "id": 51,
+      "date": "2026-12-11",
+      "location": "Mama town, Farin Ruwa Development Area, Wamba LGA, Nasarawa State, Nigeria",
+      "title": "Anglican priest Rev. Bitrus Anyiza killed with other Christians in Mama, Nasarawa",
+      "summary": "The Rev. Bitrus Anyiza (also styled Venerable), priest of St. John's Anglican Church in Mama town, Wamba LGA, Nasarawa State, was killed on the night of Friday, Dec. 11. A church member, Isaiah Nehemiah, told Christian Daily International-Morning Star News that Fulani assailants killed the priest while the community slept, along with five other Christians in Mama. Attorney and community leader Dakuni Wilson described the attackers as unidentified gunmen. Nexa.ng, citing a community account, reported two attacks on Mama on Dec. 10 and 11 that left two people dead and several injured, and said the reverend killed on Dec. 11 had taken part in burying the first victim; it noted that the casualty details had not been officially confirmed.",
+      "source": "Christian Daily International-Morning Star News; Nexa.ng",
+      "url": "https://morningstarnews.org/2026/12/anglican-priest-killed-in-nasarawa-nigeria-2nd-pastor-slain-in-plateau-state/",
+      "isRecent": true,
+      "region": "Africa",
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
+    },
+    {
+      "id": 52,
+      "date": "2026-12-09",
+      "location": "Hantupara, Danguajhar (Denguajhar) tea estate, Jalpaiguri, West Bengal, India",
+      "title": "Pastors beaten and stage set on fire at pre-Christmas event on Jalpaiguri tea estate",
+      "summary": "On Wednesday, Dec. 9, members of the Vishwa Hindu Parishad (VHP) and Bajrang Dal disrupted a pre-Christmas celebration at Hantupara on the Danguajhar tea estate near Jalpaiguri, vandalizing the stage and assaulting participants, The Telegraph reported. Pastor Anil Oraon told Alt News that about 40-50 men chanting \"Jai Sri Ram\" and identifying themselves as Bajrang Dal stormed the venue around 3:30 p.m. while he, Pastor Milan and a woman were preparing for the 5:30 p.m. event, which had police permission. He said they beat the three with hands, helmets, chairs and bamboo poles, dragged the woman by her hair, and set the stage on fire, and that both pastors were taken to hospital. An FIR registered on Dec. 12 on Oraon's complaint says \"50-60 individuals launched a violent attack targeting the victims because of their Christian faith,\" according to Alt News. The Telegraph reported at least five people from both sides injured and complaints lodged by both sides; a VHP leader said the group went to protest alleged conversions of tribal people.",
+      "source": "Alt News; The Telegraph India",
+      "url": "https://www.altnews.in/church-vandalised-pastors-beaten-up-in-north-bengal-2-attacks-in-3-days-in-jalpaiguri-district/",
+      "isRecent": false,
+      "region": "Asia",
+      "flag": "🇮🇳",
+      "countryCode": "in",
+      "country": "India"
     }
   ]
 };
