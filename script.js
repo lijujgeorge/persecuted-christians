@@ -1,7 +1,7 @@
 // Embedded data so the site works anywhere (no fetch of data.json needed).
 // Keep in sync with data.json.
 const DATA = {
-  "lastUpdated": "2026-12-14T21:59:03Z",
+  "lastUpdated": "2026-12-19T18:01:47Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -703,7 +703,7 @@ const DATA = {
       "summary": "The Rev. Bitrus Anyiza (also styled Venerable), priest of St. John's Anglican Church in Mama town, Wamba LGA, Nasarawa State, was killed on the night of Friday, Dec. 11. A church member, Isaiah Nehemiah, told Christian Daily International-Morning Star News that Fulani assailants killed the priest while the community slept, along with five other Christians in Mama. Attorney and community leader Dakuni Wilson described the attackers as unidentified gunmen. Nexa.ng, citing a community account, reported two attacks on Mama on Dec. 10 and 11 that left two people dead and several injured, and said the reverend killed on Dec. 11 had taken part in burying the first victim; it noted that the casualty details had not been officially confirmed.",
       "source": "Christian Daily International-Morning Star News; Nexa.ng",
       "url": "https://morningstarnews.org/2026/12/anglican-priest-killed-in-nasarawa-nigeria-2nd-pastor-slain-in-plateau-state/",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Africa",
       "flag": "🇳🇬",
       "countryCode": "ng",
@@ -722,6 +722,34 @@ const DATA = {
       "flag": "🇮🇳",
       "countryCode": "in",
       "country": "India"
+    },
+    {
+      "id": 53,
+      "date": "2026-12-18",
+      "location": "Horop and Kaban roads, Nina, Mushere West district, Bokkos LGA, Plateau State, Nigeria",
+      "title": "Six killed in two road ambushes on Mushere Christians in Bokkos, Plateau",
+      "summary": "Armed militants set up two separate ambushes between about 8 a.m. and 10 a.m. on Friday, Dec. 18, on roads near Horop and Kaban in the Mushere West district of Bokkos LGA, close to the Plateau-Nasarawa border, killing six people and wounding two others, TruthNigeria reported. TruthNigeria said the attacks targeted previously displaced members of the majority-Christian Mushere tribe, and the conflict reporter Masara Kim described the assailants as Fulani jihadists who had killed \"at least 5 Christians.\" A survivor told the Mushere Youth Movement secretary that Fulani attackers ambushed their vehicle at Nina, killing two women and injuring the driver and another woman, after a motorcycle carrying three people had already been ambushed. A police source in Bokkos told TruthNigeria that a sixth body, identified as Geoffrey Maurice, 42, was found hours later, and that all the victims had gunshot and knife wounds, five of them with their throats slit. The Mushere Chiefdom Development Association said five lives were lost at Kaban. THISDAY, Daily Post, Daily Trust and Legit.ng reported five killed and two injured; Daily Trust and Legit.ng described the victims as farmers ambushed while returning from their farms. The six dead were named as Longret Domshak, 27, Dibang Danjuma Meri, 39, Dahow Kason, 62, Mr. Jack of Qua'an Pan, Yohana Mutka, 57, and Geoffrey Maurice, 42, and the injured as Njukumnan Ilyasu, 30, and Saraya Monday, 51.",
+      "source": "TruthNigeria; FIJ; Daily Post Nigeria; THISDAY; Daily Trust; Legit.ng",
+      "url": "https://truthnigeria.com/2026/12/fulani-militias-kill-six-near-plateau-nasarawa-border-days-before-christmas/",
+      "isRecent": true,
+      "region": "Africa",
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
+    },
+    {
+      "id": 54,
+      "date": "2026-12-16",
+      "location": "Amishra kebele, near Arboye, Jeju woreda, East Arsi Zone, Oromia, Ethiopia",
+      "title": "Church administrator and two others killed in overnight attack in Jeju, Arsi",
+      "summary": "In an overnight attack at around 3 a.m. on Wednesday, Dec. 16, armed men killed three people in Amishra kebele, about three kilometres outside Arboye town in Jeju woreda, East Arsi Zone, according to the Arsi Diocese's media office as reported by Borkena and DNE Africa. The woreda church administration identified the victims as Melake Hiywot Keshi Shiferaw, administrator of the Amishra Debre Hiywot Medhane Alem Church, along with Abu Aba and Zemede-Kun Gosa; an unknown number of other residents were abducted and their whereabouts remain unknown. The diocese described the attacks in Jeju and Asako as targeting Ethiopian Orthodox Tewahedo Church faithful, and Archbishop Abune Elias called on government bodies to provide strong protection. Social media accounts reporting the funeral blamed Oromo militants. Frontlines.et lists the Dec. 16 Jeju attack as three civilians killed. In a separate case reported by the diocese, four Orthodox passengers abducted on Dec. 5 while travelling from Asako to Abomsa were killed by their captors despite ransom payments, the families were told on Dec. 13.",
+      "source": "Borkena; DNE Africa; Frontlines.et",
+      "url": "https://africa.dailynewsegypt.com/seven-orthodox-christians-including-church-clergy-killed-in-ethiopias-arsi-zone/",
+      "isRecent": true,
+      "region": "Africa",
+      "flag": "🇪🇹",
+      "countryCode": "et",
+      "country": "Ethiopia"
     }
   ]
 };
