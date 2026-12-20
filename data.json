@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:01:47Z",
+  "lastUpdated": "2026-12-20T16:04:14Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -460,8 +460,8 @@
       "date": "2026-10-23",
       "location": "St. George's Greek Orthodox Church, Hmoud, Karak, Jordan",
       "title": "Gunmen open fire on funeral at Orthodox church in Karak, killing 10",
-      "summary": "Gunmen opened fire during a funeral at St. George's Orthodox Church in Hmoud on Oct. 23, killing nine men and wounding 34; a tenth victim died of his wounds on Nov. 29. Most victims were from the Christian Halasah clan. Three men described by authorities as followers of extremist ideology were sentenced to death, and the sentences were upheld on Nov. 29.",
-      "source": "The National",
+      "summary": "Gunmen opened fire during a funeral at St. George's Orthodox Church in Hmoud on Oct. 23, killing nine men and wounding 34; a tenth victim died of his wounds on Nov. 29. Most victims were from the Christian Halasah clan. Three men described by authorities as followers of extremist ideology — two Jordanian brothers and their brother-in-law — were sentenced to death, and the sentences were upheld on Nov. 29. Jordanian authorities executed all three men by hanging at dawn on Dec. 20 at Sawaqa prison, with relatives of the victims present.",
+      "source": "The National; BBC News; Al Jazeera",
       "url": "https://www.thenationalnews.com/news/mena/2026/11/29/jordan-court-upholds-death-sentences-for-three-men-over-deadly-church-attack/",
       "isRecent": false,
       "region": "Middle East",
@@ -743,11 +743,25 @@
       "summary": "In an overnight attack at around 3 a.m. on Wednesday, Dec. 16, armed men killed three people in Amishra kebele, about three kilometres outside Arboye town in Jeju woreda, East Arsi Zone, according to the Arsi Diocese's media office as reported by Borkena and DNE Africa. The woreda church administration identified the victims as Melake Hiywot Keshi Shiferaw, administrator of the Amishra Debre Hiywot Medhane Alem Church, along with Abu Aba and Zemede-Kun Gosa; an unknown number of other residents were abducted and their whereabouts remain unknown. The diocese described the attacks in Jeju and Asako as targeting Ethiopian Orthodox Tewahedo Church faithful, and Archbishop Abune Elias called on government bodies to provide strong protection. Social media accounts reporting the funeral blamed Oromo militants. Frontlines.et lists the Dec. 16 Jeju attack as three civilians killed. In a separate case reported by the diocese, four Orthodox passengers abducted on Dec. 5 while travelling from Asako to Abomsa were killed by their captors despite ransom payments, the families were told on Dec. 13.",
       "source": "Borkena; DNE Africa; Frontlines.et",
       "url": "https://africa.dailynewsegypt.com/seven-orthodox-christians-including-church-clergy-killed-in-ethiopias-arsi-zone/",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Africa",
       "flag": "🇪🇹",
       "countryCode": "et",
       "country": "Ethiopia"
+    },
+    {
+      "id": 55,
+      "date": "2026-12-18",
+      "location": "Kuldiha village, Indpur Police Station area, Bankura district, West Bengal, India",
+      "title": "Mob vandalizes independent church and assaults Christians in Bankura; four arrested",
+      "summary": "A crowd of about 150 to 200 people allegedly attacked Christian residents and vandalized an independent church and attached home in Kuldiha village, under Indpur Police Station in Bankura district, on Friday, Dec. 18, according to representations filed with district authorities by the Bangiya Christiya Pariseba (BCP) and the National Christian Council (NCC) West Bengal and reported by the Millennium Post and Catholic Connect. The groups alleged that attackers damaged tin roofing, furniture and household belongings, assaulted Pastor Bhagyadhar Bauri and Pastor Sudha Bauri, and struck Bhagyadhar Bauri's 19-year-old daughter, Sikha Bauri, when she tried to film the confrontation. Police subsequently took four Christians into custody — named by BCP as Bhagyadhar Bauri, Pastor Sudha Bauri, Pastor Sanjay Mal and Fatik — and registered an FIR alleging religious conversion, while women in the household were reportedly intimidated and Christian families in nearby Ekkadala village were threatened with forced reconversion and warned against celebrating Christmas on Dec. 25. Both BCP and NCC West Bengal appealed to the Bankura Superintendent of Police for round-the-clock police protection and an impartial investigation.",
+      "source": "Millennium Post; Catholic Connect",
+      "url": "https://www.millenniumpost.in/bengal/after-church-vandalism-in-bankura-bcp-seeks-police-protection-for-christian-families-687604",
+      "isRecent": true,
+      "region": "Asia",
+      "flag": "🇮🇳",
+      "countryCode": "in",
+      "country": "India"
     }
   ]
 }
