@@ -24,14 +24,42 @@
   </header>
 
   <main class="container">
+
+    <section id="overview" class="overview" aria-label="Overview of reports">
+      <div class="deck-shell">
+        <button type="button" class="deck-nav" id="deckPrev" aria-label="Previous summary card" aria-controls="summaryDeck">&#8249;</button>
+        <div class="summary-deck" id="summaryDeck" role="list" aria-label="Summary cards, swipe sideways"></div>
+        <button type="button" class="deck-nav" id="deckNext" aria-label="Next summary card" aria-controls="summaryDeck">&#8250;</button>
+      </div>
+      <div class="deck-dots" id="deckDots" aria-label="Summary card position"></div>
+
+      <div class="timeline" id="timeline">
+        <h2 class="overview-h2">Reports by month</h2>
+        <div class="chart" id="monthChart" role="group" aria-label="Reports per month"></div>
+        <p class="chart-caption" id="chartCaption"></p>
+        <div class="chart-detail" id="chartDetail" aria-live="polite" hidden></div>
+      </div>
+
+      <div class="browse-wrap">
+        <button type="button" class="browse-cta" id="browseAll">Browse all reports &#8595;</button>
+      </div>
+    </section>
     <section id="recentSection" class="recent-section" style="display:none;">
       <h2>🔴 Last 24 Hours / Breaking</h2>
       <div id="recentGrid" class="cards-grid"></div>
     </section>
 
-    <section>
-      <h2>📋 All Reported Incidents</h2>
-      <p class="note">Scroll down to load older reports.</p>
+    <section id="feedSection">
+      <h2 id="feedHeading" tabindex="-1">📋 All Reported Incidents</h2>
+      <div class="feed-controls">
+        <label for="countryFilter">Country</label>
+        <select id="countryFilter"><option value="">All countries</option></select>
+      </div>
+      <div class="filter-banner" id="filterBanner" role="status" hidden>
+        <span id="filterText"></span>
+        <button type="button" class="clear-filter" id="clearFilter">Clear filter</button>
+      </div>
+      <p class="note" id="feedNote">Scroll down to load older reports.</p>
       <div id="allFeed" class="feed"></div>
       <div id="feedSentinel" aria-hidden="true" style="height:1px;"></div>
       <div id="loader" class="loader" style="display:none;">Loading more...</div>

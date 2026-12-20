@@ -758,6 +758,8 @@ let allIncidents = [];
 let displayedCount = 0;
 const BATCH_SIZE = 5;
 let isLoading = false;
+let feedItems = [];
+let feedToken = 0;
 
 function loadData() {
   try {
@@ -785,7 +787,9 @@ function loadData() {
       .map(x => x.item);
 
     renderRecent();
+    feedItems = allIncidents;
     loadMore();
+    initOverview();
   } catch (err) {
     document.getElementById('statsBar').textContent = 'Error loading data.';
     console.error(err);
@@ -860,16 +864,18 @@ function loadMore() {
   document.getElementById('loader').style.display = 'block';
 
   setTimeout(() => {
-    const nextBatch = allIncidents.slice(displayedCount, displayedCount + BATCH_SIZE);
+    const token = feedToken;
+    const nextBatch = feedItems.slice(displayedCount, displayedCount + BATCH_SIZE);
     const feed = document.getElementById('allFeed');
     nextBatch.forEach(item => {
       feed.insertAdjacentHTML('beforeend', createFeedItem(item));
     });
     displayedCount += nextBatch.length;
 
+    if (token !== feedToken) return; // feed was reset by a filter change
     document.getElementById('loader').style.display = 'none';
     isLoading = false;
-    if (displayedCount >= allIncidents.length) {
+    if (displayedCount >= feedItems.length) {
       document.getElementById('endMessage').style.display = 'block';
       if (observer) observer.disconnect();
     } else if (sentinelInView()) {
@@ -895,5 +901,337 @@ window.addEventListener('scroll', () => {
     loadMore();
   }
 });
+
+
+// ===== Front-page overview: summary deck, monthly chart, feed filters =====
+// Every figure is computed from DATA at runtime.
+const MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const MONTH_SHORT = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+let activeFilter = null;      // { type: 'recent' } | { type: 'country', value } | { type: 'month', value: 'YYYY-MM' }
+let selectedMonth = null;
+
+function esc(str) {
+  return String(str == null ? '' : str).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+// Strictly YYYY-MM or YYYY-MM-DD with a valid month; returns 'YYYY-MM' or null.
+function monthKey(date) {
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(String(date || '').trim());
+  if (!m) return null;
+  const mo = +m[2];
+  if (mo < 1 || mo > 12) return null;
+  if (m[3] && (+m[3] < 1 || +m[3] > 31)) return null;
+  return `${m[1]}-${m[2]}`;
+}
+
+function monthLabel(key) {
+  const [y, m] = key.split('-').map(Number);
+  return `${MONTH_NAMES[m - 1]} ${y}`;
+}
+
+function plural(n, word) { return `${n} ${word}${n === 1 ? '' : 's'}`; }
+
+function overviewStats() {
+  const inc = DATA.incidents || [];
+  const countries = new Map();
+  inc.forEach(i => {
+    const c = (i.country || '').trim();
+    if (!c) return;
+    countries.set(c, (countries.get(c) || 0) + 1);
+  });
+  const isGlobal = c => /^global$/i.test(c);
+  const globalCount = [...countries.keys()].filter(isGlobal).reduce((n, c) => n + countries.get(c), 0);
+  const ranked = [...countries.entries()].filter(([c]) => !isGlobal(c))
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+
+  const months = new Map();
+  let undated = 0;
+  inc.forEach(i => {
+    const k = monthKey(i.date);
+    if (!k) { undated++; return; }
+    if (!months.has(k)) months.set(k, []);
+    months.get(k).push(i);
+  });
+  const keys = [...months.keys()].sort();
+  let peak = null;
+  keys.forEach(k => { if (!peak || months.get(k).length > months.get(peak).length) peak = k; });
+
+  return {
+    total: inc.length,
+    countries, ranked, globalCount,
+    countryCount: ranked.length,
+    recent: allIncidents.filter(i => i.isRecent),
+    months, keys, peak, undated,
+    monthDated: inc.length - undated
+  };
+}
+
+function spanNote(st) {
+  if (!st.keys.length) return '';
+  const a = st.keys[0], b = st.keys[st.keys.length - 1];
+  return a === b ? monthLabel(a) : `${monthLabel(a)} – ${monthLabel(b)}`;
+}
+
+function recentNote(st) {
+  if (!st.recent.length) return 'No reports marked recent right now';
+  const parts = st.recent.slice(0, 3).map(i => `${i.country || 'Global'}, ${i.date}`);
+  const more = st.recent.length > 3 ? ` +${st.recent.length - 3} more` : '';
+  return `Marked recent: ${parts.join(' · ')}${more}`;
+}
+
+function renderSummaryDeck() {
+  const st = overviewStats();
+  const deck = document.getElementById('summaryDeck');
+  if (!deck) return;
+  const top = st.ranked[0];
+  const runner = st.ranked[1];
+  const cards = [
+    { label: 'Verified Reports', value: String(st.total), note: spanNote(st), cue: 'View reports →', action: 'all' },
+    { label: 'Countries Covered', value: String(st.countryCount),
+      note: st.globalCount ? `Plus ${plural(st.globalCount, 'global overview report')}` : 'Countries and territories with reports',
+      cue: 'Choose a country →', action: 'countries' },
+    { label: 'Recent Reports', value: String(st.recent.length), note: recentNote(st), cue: 'View recent →', action: 'recent' },
+    { label: 'Most Affected Country', value: top ? `${top[0]}: ${top[1]}` : '—', text: true,
+      note: runner ? `Next: ${runner[0]} (${runner[1]})` : '', cue: 'View reports →', action: 'top', data: top ? top[0] : '' },
+    { label: 'Peak Month', value: st.peak ? `${monthLabel(st.peak)}: ${st.months.get(st.peak).length}` : '—', text: true,
+      note: st.peak ? `Most reports in a single month (${plural(st.monthDated, 'month-dated report')})` : '',
+      cue: 'View reports →', action: 'peak', data: st.peak || '' }
+  ];
+  deck.innerHTML = cards.map((c, idx) => `
+    <button type="button" class="summary-card" role="listitem" data-action="${c.action}" data-value="${esc(c.data || '')}" data-index="${idx}">
+      <span class="sc-label">${esc(c.label)}</span>
+      <span class="sc-value${c.text ? ' sc-text' : ''}">${esc(c.value)}</span>
+      <span class="sc-note">${esc(c.note)}</span>
+      <span class="sc-cue">${esc(c.cue)}</span>
+    </button>`).join('');
+
+  const dots = document.getElementById('deckDots');
+  dots.innerHTML = cards.map((_, idx) => `<button type="button" class="deck-dot${idx === 0 ? ' active' : ''}" data-index="${idx}" aria-label="Go to summary card ${idx + 1}"></button>`).join('');
+
+  deck.querySelectorAll('.summary-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const a = card.dataset.action;
+      if (a === 'all') { setFilter(null); scrollToFeed(); }
+      else if (a === 'countries') { scrollToFeed(true); }
+      else if (a === 'recent') { setFilter({ type: 'recent' }); scrollToFeed(); }
+      else if (a === 'top' && card.dataset.value) { setFilter({ type: 'country', value: card.dataset.value }); scrollToFeed(); }
+      else if (a === 'peak' && card.dataset.value) { setFilter({ type: 'month', value: card.dataset.value }); scrollToFeed(); }
+    });
+  });
+  dots.querySelectorAll('.deck-dot').forEach(dot => {
+    dot.addEventListener('click', () => scrollDeckTo(+dot.dataset.index));
+  });
+  updateDeckState();
+}
+
+function deckCards() { return [...document.querySelectorAll('#summaryDeck .summary-card')]; }
+
+function deckIndex() {
+  const deck = document.getElementById('summaryDeck');
+  const cards = deckCards();
+  if (!deck || !cards.length) return 0;
+  if (deck.scrollLeft + deck.clientWidth >= deck.scrollWidth - 4) return cards.length - 1;
+  const left = deck.getBoundingClientRect().left + 2;
+  let best = 0, bestD = Infinity;
+  cards.forEach((c, i) => {
+    const d = Math.abs(c.getBoundingClientRect().left - left);
+    if (d < bestD) { bestD = d; best = i; }
+  });
+  return best;
+}
+
+function scrollDeckTo(i) {
+  const deck = document.getElementById('summaryDeck');
+  const cards = deckCards();
+  if (!cards.length) return;
+  i = Math.max(0, Math.min(cards.length - 1, i));
+  const delta = cards[i].getBoundingClientRect().left - deck.getBoundingClientRect().left - 2;
+  deck.scrollBy({ left: delta, behavior: 'smooth' });
+}
+
+function updateDeckState() {
+  const deck = document.getElementById('summaryDeck');
+  if (!deck) return;
+  const idx = deckIndex();
+  document.querySelectorAll('#deckDots .deck-dot').forEach((d, i) => d.classList.toggle('active', i === idx));
+  const prev = document.getElementById('deckPrev'), next = document.getElementById('deckNext');
+  if (prev) prev.disabled = deck.scrollLeft <= 2;
+  if (next) next.disabled = deck.scrollLeft + deck.clientWidth >= deck.scrollWidth - 2;
+}
+
+function monthRange(keys) {
+  if (!keys.length) return [];
+  const out = [];
+  let [y, m] = keys[0].split('-').map(Number);
+  const [ey, em] = keys[keys.length - 1].split('-').map(Number);
+  while (y < ey || (y === ey && m <= em)) {
+    out.push(`${y}-${String(m).padStart(2, '0')}`);
+    m++; if (m > 12) { m = 1; y++; }
+  }
+  return out;
+}
+
+function countriesIn(list) {
+  const counts = new Map();
+  list.forEach(i => { const c = i.country || 'Global'; counts.set(c, (counts.get(c) || 0) + 1); });
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(e => e[0]);
+}
+
+function renderMonthChart() {
+  const st = overviewStats();
+  const chart = document.getElementById('monthChart');
+  if (!chart) return;
+  const range = monthRange(st.keys);
+  const prevScroll = chart.scrollLeft;
+  const hadBars = chart.children.length > 0;
+  const max = Math.max(1, ...st.keys.map(k => st.months.get(k).length));
+  chart.innerHTML = range.map(k => {
+    const n = st.months.has(k) ? st.months.get(k).length : 0;
+    const [y, m] = k.split('-').map(Number);
+    const h = n ? Math.max(6, Math.round((n / max) * 100)) : 2;
+    return `
+      <button type="button" class="chart-col${n ? '' : ' zero'}${selectedMonth === k ? ' selected' : ''}" data-month="${k}"
+        ${n ? '' : 'disabled'} aria-pressed="${selectedMonth === k}" aria-label="${monthLabel(k)}: ${plural(n, 'report')}">
+        <span class="chart-count">${n || ''}</span>
+        <span class="chart-bar" style="height:${h}%"></span>
+        <span class="chart-label">${MONTH_SHORT[m - 1]}<span class="yr">${m === 1 || k === range[0] ? y : ''}</span></span>
+      </button>`;
+  }).join('');
+  // On narrow screens the timeline scrolls sideways; start at the latest months.
+  if (hadBars) chart.scrollLeft = prevScroll;
+  else if (chart.scrollWidth > chart.clientWidth) chart.scrollLeft = chart.scrollWidth;
+  chart.querySelectorAll('.chart-col:not(.zero)').forEach(col => {
+    col.addEventListener('click', () => {
+      selectedMonth = selectedMonth === col.dataset.month ? null : col.dataset.month;
+      renderMonthChart();
+      renderChartDetail();
+    });
+  });
+  const cap = document.getElementById('chartCaption');
+  cap.textContent = `${plural(st.monthDated, 'month-dated report')} plotted; ` +
+    (st.undated ? `${st.undated} multi-year/ongoing ${st.undated === 1 ? 'summary' : 'summaries'} included in the full feed.` : 'every report is included.');
+  renderChartDetail();
+}
+
+function renderChartDetail() {
+  const box = document.getElementById('chartDetail');
+  if (!box) return;
+  const st = overviewStats();
+  if (!selectedMonth || !st.months.has(selectedMonth)) { box.hidden = true; box.innerHTML = ''; return; }
+  const list = st.months.get(selectedMonth);
+  const countries = countriesIn(list);
+  const shown = countries.slice(0, 6).join(', ') + (countries.length > 6 ? ', …' : '');
+  box.hidden = false;
+  box.innerHTML = `<span class="detail-text">${esc(monthLabel(selectedMonth))}: ${plural(list.length, 'report')} across ${esc(shown)}</span>` +
+    `<button type="button" class="detail-link" id="monthDrill">View all ${list.length} ${list.length === 1 ? 'report' : 'reports'} →</button>`;
+  document.getElementById('monthDrill').addEventListener('click', () => {
+    setFilter({ type: 'month', value: selectedMonth });
+    scrollToFeed();
+  });
+}
+
+function matchesFilter(item, f) {
+  if (!f) return true;
+  if (f.type === 'recent') return !!item.isRecent;
+  if (f.type === 'country') return (item.country || '') === f.value;
+  if (f.type === 'month') return monthKey(item.date) === f.value;
+  return true;
+}
+
+function filterLabel(f) {
+  if (!f) return '';
+  if (f.type === 'recent') return 'Recent reports';
+  if (f.type === 'country') return f.value;
+  if (f.type === 'month') return monthLabel(f.value);
+  return '';
+}
+
+function setFilter(f) {
+  activeFilter = f;
+  feedItems = allIncidents.filter(i => matchesFilter(i, f));
+  feedToken++;
+  isLoading = false;
+  displayedCount = 0;
+  document.getElementById('allFeed').innerHTML = '';
+  document.getElementById('loader').style.display = 'none';
+  document.getElementById('endMessage').style.display = 'none';
+  if (observer) {
+    const sentinel = document.getElementById('feedSentinel');
+    observer.disconnect();
+    if (sentinel) observer.observe(sentinel);
+  }
+  const banner = document.getElementById('filterBanner');
+  if (f) {
+    banner.hidden = false;
+    document.getElementById('filterText').textContent =
+      `Showing ${feedItems.length} of ${allIncidents.length} reports · ${filterLabel(f)}`;
+  } else {
+    banner.hidden = true;
+  }
+  const sel = document.getElementById('countryFilter');
+  if (sel) sel.value = f && f.type === 'country' ? f.value : '';
+  const note = document.getElementById('feedNote');
+  if (feedItems.length === 0) {
+    note.textContent = 'No reports match this filter.';
+    document.getElementById('endMessage').style.display = 'none';
+  } else {
+    note.textContent = 'Scroll down to load older reports.';
+    loadMore();
+  }
+}
+
+function scrollToFeed(focusCountry) {
+  const target = document.getElementById('feedSection') || document.getElementById('feedHeading');
+  if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  if (focusCountry) {
+    const sel = document.getElementById('countryFilter');
+    if (sel) {
+      setTimeout(() => {
+        sel.focus({ preventScroll: true });
+        if (typeof sel.showPicker === 'function') { try { sel.showPicker(); } catch (e) { /* needs user gesture */ } }
+      }, 450);
+    }
+  }
+}
+
+function populateCountryFilter() {
+  const sel = document.getElementById('countryFilter');
+  if (!sel) return;
+  const st = overviewStats();
+  const names = [...st.countries.keys()].sort((a, b) => a.localeCompare(b));
+  sel.innerHTML = '<option value="">All countries</option>' +
+    names.map(c => `<option value="${esc(c)}">${esc(c)} (${st.countries.get(c)})</option>`).join('');
+  sel.addEventListener('change', () => {
+    setFilter(sel.value ? { type: 'country', value: sel.value } : null);
+  });
+}
+
+let overviewReady = false;
+function initOverview() {
+  if (!document.getElementById('overview')) return;
+  renderSummaryDeck();
+  renderMonthChart();
+  const total = (DATA.incidents || []).length;
+  const browse = document.getElementById('browseAll');
+  if (browse) {
+    browse.innerHTML = `Browse all ${total} reports &#8595;`;
+    if (!overviewReady) browse.addEventListener('click', () => { setFilter(null); scrollToFeed(); });
+  }
+  const clear = document.getElementById('clearFilter');
+  if (clear && !overviewReady) clear.addEventListener('click', () => setFilter(null));
+  if (!overviewReady) {
+    populateCountryFilter();
+    const deck = document.getElementById('summaryDeck');
+    let raf = null;
+    deck.addEventListener('scroll', () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => { raf = null; updateDeckState(); });
+    }, { passive: true });
+    window.addEventListener('resize', updateDeckState);
+    document.getElementById('deckPrev').addEventListener('click', () => scrollDeckTo(deckIndex() - 1));
+    document.getElementById('deckNext').addEventListener('click', () => scrollDeckTo(deckIndex() + 1));
+    overviewReady = true;
+  }
+}
 
 loadData();
