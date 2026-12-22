@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T15:59:58Z",
+  "lastUpdated": "2026-12-22T15:57:36Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -729,7 +729,7 @@
       "summary": "Armed militants set up two separate ambushes between about 8 a.m. and 10 a.m. on Friday, Dec. 18, on roads near Horop and Kaban in the Mushere West district of Bokkos LGA, close to the Plateau-Nasarawa border, killing six people and wounding two others, TruthNigeria reported. TruthNigeria said the attacks targeted previously displaced members of the majority-Christian Mushere tribe, and the conflict reporter Masara Kim described the assailants as Fulani jihadists who had killed \"at least 5 Christians.\" A survivor told the Mushere Youth Movement secretary that Fulani attackers ambushed their vehicle at Nina, killing two women and injuring the driver and another woman, after a motorcycle carrying three people had already been ambushed. A police source in Bokkos told TruthNigeria that a sixth body, identified as Geoffrey Maurice, 42, was found hours later, and that all the victims had gunshot and knife wounds, five of them with their throats slit. The Mushere Chiefdom Development Association said five lives were lost at Kaban. THISDAY, Daily Post, Daily Trust and Legit.ng reported five killed and two injured; Daily Trust and Legit.ng described the victims as farmers ambushed while returning from their farms. The six dead were named as Longret Domshak, 27, Dibang Danjuma Meri, 39, Dahow Kason, 62, Mr. Jack of Qua'an Pan, Yohana Mutka, 57, and Geoffrey Maurice, 42, and the injured as Njukumnan Ilyasu, 30, and Saraya Monday, 51.",
       "source": "TruthNigeria; FIJ; Daily Post Nigeria; THISDAY; Daily Trust; Legit.ng",
       "url": "https://truthnigeria.com/2026/12/fulani-militias-kill-six-near-plateau-nasarawa-border-days-before-christmas/",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Africa",
       "flag": "🇳🇬",
       "countryCode": "ng",
@@ -757,7 +757,7 @@
       "summary": "A crowd of about 150 to 200 people allegedly attacked Christian residents and vandalized an independent church and attached home in Kuldiha village, under Indpur Police Station in Bankura district, on Friday, Dec. 18, according to representations filed with district authorities by the Bangiya Christiya Pariseba (BCP) and the National Christian Council (NCC) West Bengal and reported by the Millennium Post and Catholic Connect. The groups alleged that attackers damaged tin roofing, furniture and household belongings, assaulted Pastor Bhagyadhar Bauri and Pastor Sudha Bauri, and struck Bhagyadhar Bauri's 19-year-old daughter, Sikha Bauri, when she tried to film the confrontation. Police subsequently took four Christians into custody — named by BCP as Bhagyadhar Bauri, Pastor Sudha Bauri, Pastor Sanjay Mal and Fatik — and registered an FIR alleging religious conversion, while women in the household were reportedly intimidated and Christian families in nearby Ekkadala village were threatened with forced reconversion and warned against celebrating Christmas on Dec. 25. Both BCP and NCC West Bengal appealed to the Bankura Superintendent of Police for round-the-clock police protection and an impartial investigation.",
       "source": "Millennium Post; Catholic Connect",
       "url": "https://www.millenniumpost.in/bengal/after-church-vandalism-in-bankura-bcp-seeks-police-protection-for-christian-families-687604",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Asia",
       "flag": "🇮🇳",
       "countryCode": "in",
@@ -790,6 +790,62 @@
       "flag": "🇮🇳",
       "countryCode": "in",
       "country": "India"
+    },
+    {
+      "id": 58,
+      "date": "2026-12-21",
+      "location": "Shullum Ba'asin village, Fann District, Barkin Ladi Local Government Area, Plateau State, Nigeria",
+      "title": "Gunmen kill six in night attack on Berom village in Barkin Ladi, Plateau",
+      "summary": "Armed gunmen invaded Shullum Ba'asin village, a settlement near Sagas in Fann District of Barkin Ladi Local Government Area in Plateau State, at about 10 p.m. on Monday, Dec. 21, opening fire sporadically as residents slept and killing six people, Daily Post Nigeria and Daily Trust reported. The attack occurred roughly three hours after the Berom Youth Moulders Association (BYM) issued a 6:56 p.m. security alert warning that heavily armed groups planned to strike rural communities in Mangu and Barkin Ladi LGAs that night. BYM President Dalyop Solomon Mwantiri, spokesman Rwang Tengwong, and Barkin Ladi resident Elvis Bot (speaking to Vanguard) confirmed the killings in the predominantly Christian Berom area, less than three weeks after the early-December massacres in Barkin Ladi. Plateau State Police spokesman SP Alfred Alabo said on Dec. 22 that the command had not yet received an official report and would verify with the local Divisional Police Officer.",
+      "source": "Daily Post Nigeria; Daily Trust; Vanguard",
+      "url": "https://dailypost.ng/2026/12/22/six-persons-killed-in-fresh-plateau-attack/",
+      "isRecent": true,
+      "region": "Africa",
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
+    },
+    {
+      "id": 59,
+      "date": "2026-12-20",
+      "location": "Manliha, Muipite administrative post, Nipepe district, Niassa province, Mozambique",
+      "title": "Insurgents raid church during Sunday worship service in Nipepe, Niassa, holding worshippers hostage",
+      "summary": "Insurgents described by police as terrorist groups surprised worshippers inside a church during a Sunday service in Manliha, Muipite administrative post, Nipepe district, in northern Mozambique's Niassa province on Dec. 20, Club of Mozambique (citing Jornal Notícias) and The Rio Times reported on Dec. 22. According to the Police of the Republic of Mozambique (PRM) Provincial Command in Niassa, the attackers held the congregation hostage, looted food from several homes, and withdrew, with Defense and Security Forces deployed to assess the situation. PRM spokesperson Nelson de Sousa said on Dec. 21 that no fatalities or abductions had been recorded by police so far, while The Rio Times noted an unverified Maputo conflict-monitoring newsletter claimed at least two people were killed and about 50 Catholic worshippers abducted. It was the second insurgent raid in Muipite administrative post in December following a Dec. 9 attack in Muluco.",
+      "source": "Club of Mozambique; Jornal Notícias; The Rio Times",
+      "url": "https://clubofmozambique.com/news/mozambique-terrorists-attack-nipepe-district-in-niassa-again/",
+      "isRecent": true,
+      "region": "Africa",
+      "flag": "🇲🇿",
+      "countryCode": "mz",
+      "country": "Mozambique"
+    },
+    {
+      "id": 60,
+      "date": "2026-12-01",
+      "location": "Deepatoli village, Kolebira block, Simdega district, Jharkhand, India",
+      "title": "Mob assaults only Christian family in Jharkhand village and pastor during pre-Christmas gathering",
+      "summary": "A group police suspect are linked to a Hindu right-wing outfit barged into the home of the only Adivasi Christian family in Deepatoli village (Kolebira police station area, Simdega district, Jharkhand) around 9 p.m. on Dec. 1 as they sat down to dinner after a small pre-Christmas prayer gathering, The Indian Express and Outlook India reported on Dec. 22. The assailants accused the family of religious conversion, beat family members, a visiting pastor, and the driver of a mobile-stage vehicle, forcibly deleted videos of the assault, and filed a conversion complaint against the family. After a video of the attack surfaced 10 days later, an FIR was registered against the assailants on Dec. 12; Kolebira police said they had found no evidence of religious conversion so far and no arrests had been made.",
+      "source": "The Indian Express; Outlook India",
+      "url": "https://indianexpress.com/article/india/pre-christmas-dinner-christian-family-jharkhand-village-attacked-11014882/",
+      "isRecent": false,
+      "region": "Asia",
+      "flag": "🇮🇳",
+      "countryCode": "in",
+      "country": "India"
+    },
+    {
+      "id": 61,
+      "date": "2026-12-08",
+      "location": "Jogonalan District, Klaten, Central Java, Indonesia",
+      "title": "Knife-wielding man vandalizes two Christian-owned food stalls and threatens workers in Central Java",
+      "summary": "A knife-wielding Muslim man vandalized two Christian-owned pork food stalls (Warung Mbah Djo and Warung Pak Kosim) in the Exit Tol Prambanan area of Jogonalan District, Klaten, Central Java, on the evening of Dec. 8, Morning Star News reported on Dec. 21 citing Detiknews, Republika, klaten.sorot.co, and Radio Elshinta. The assailant tore down six banners and smashed plaques, threatened a stall attendant with a sharp weapon, and pursued one owner to his home; both eateries remained closed two weeks later. Klaten police detained a suspect identified as RF and stated the attack was motivated by his religious belief (\"In his view, it was wrong according to his teachings\").",
+      "source": "Morning Star News; Detiknews; Republika; Radio Elshinta",
+      "url": "https://morningstarnews.org/2026/12/knife-wielding-muslim-threatens-vandalizes-pork-stalls-in-indonesia/",
+      "isRecent": false,
+      "region": "Asia",
+      "flag": "🇮🇩",
+      "countryCode": "id",
+      "country": "Indonesia"
     }
   ]
 }

@@ -33,6 +33,7 @@ REVIEWED = {
     (43, 45): "same LGA (Askira-Uba) and 7 days apart, but distinct communities and dates: Payadana Dec 1 vs Wachirakabi Nov 24",
     (46, 52): "same district (Jalpaiguri, West Bengal), 3 days apart, but distinct events: Rhema Pentecostal Church, Siliguri, Dec 6 vs pre-Christmas event at Danguajhar tea estate, Dec 9; Alt News and The Telegraph describe them as two separate attacks",
     (48, 49): "same LGA (Hong, Adamawa), 2 days apart, but distinct communities and dates: Gashala villages Dec 5-6 vs Mbalwaha Dec 8; Daily Trust Dec 9 reports Mbalwaha as a later, separate attack",
+    (56, 58): "different states and dates: Dzurok, Michika LGA, Adamawa State (Dec 20) vs Shullum Ba'asin, Barkin Ladi LGA, Plateau State (Dec 21)",
 }
 path = sys.argv[1] if len(sys.argv) > 1 else 'data.json'
 inc = json.load(open(path))['incidents']
