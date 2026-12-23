@@ -1,7 +1,7 @@
 // Embedded data so the site works anywhere (no fetch of data.json needed).
 // Keep in sync with data.json.
 const DATA = {
-  "lastUpdated": "2026-12-22T15:57:36Z",
+  "lastUpdated": "2026-12-23T16:07:51Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -810,10 +810,10 @@ const DATA = {
     {
       "id": 59,
       "date": "2026-12-20",
-      "location": "Manliha, Muipite administrative post, Nipepe district, Niassa province, Mozambique",
-      "title": "Insurgents raid church during Sunday worship service in Nipepe, Niassa, holding worshippers hostage",
-      "summary": "Insurgents described by police as terrorist groups surprised worshippers inside a church during a Sunday service in Manliha, Muipite administrative post, Nipepe district, in northern Mozambique's Niassa province on Dec. 20, Club of Mozambique (citing Jornal Notícias) and The Rio Times reported on Dec. 22. According to the Police of the Republic of Mozambique (PRM) Provincial Command in Niassa, the attackers held the congregation hostage, looted food from several homes, and withdrew, with Defense and Security Forces deployed to assess the situation. PRM spokesperson Nelson de Sousa said on Dec. 21 that no fatalities or abductions had been recorded by police so far, while The Rio Times noted an unverified Maputo conflict-monitoring newsletter claimed at least two people were killed and about 50 Catholic worshippers abducted. It was the second insurgent raid in Muipite administrative post in December following a Dec. 9 attack in Muluco.",
-      "source": "Club of Mozambique; Jornal Notícias; The Rio Times",
+      "location": "Manliha (also Manlia/Manlias), Muipite administrative post, Nipepe district, Niassa province, Mozambique",
+      "title": "Insurgents attack church in Nipepe, Niassa, killing Christians and abducting worshippers; 12 later reported dead",
+      "summary": "Insurgents described by police as terrorist groups surprised worshippers inside a church during a Sunday service in Manliha, Muipite administrative post, Nipepe district, in northern Mozambique's Niassa province on Dec. 20, Club of Mozambique (citing Jornal Notícias) and The Rio Times reported on Dec. 22. According to the Police of the Republic of Mozambique (PRM) Provincial Command in Niassa, the attackers held the congregation hostage, looted food from several homes, and withdrew, with Defense and Security Forces deployed to assess the situation. PRM spokesperson Nelson de Sousa said on Dec. 21 that no fatalities or abductions had been recorded by police so far. Later reports contradicted that account. Zitamar News reported on Dec. 21 that at least two people were killed and around 50 Catholic worshippers abducted, and on Dec. 22 that at least 12 people were found dead near Manlia on Monday, Dec. 21, some of them beheaded. E-Global reported that residents of Nipepe town began fleeing on Dec. 21 after the 12 bodies were discovered, and that Islamic State propaganda channels posted on Dec. 21 claiming that on Dec. 20 they had killed 12 people whom the group identified as Christians, and burned a church and 41 homes. Barnabas Aid (Dec. 23) reported that 12 Christians were beheaded, a church destroyed and 41 homes burned in Manlia. Aid to the Church in Need (Dec. 22) quoted Fr. Alverino Afonso of São João de Brito parish in Nipepe as saying three Christians praying in the chapel were surrounded and murdered, the chapel was burned, and about 50 Christians were abducted (\"We do not know if they are dead or alive\"); he warned the death toll could be higher, and Bishop Atanasio Canira of Lichinga said the number of fatalities was still uncertain. It was the second insurgent raid in Muipite administrative post in December following a Dec. 9 attack in Muluco; Fr. Alverino said chapels in Nambuaram and Muluku were destroyed in attacks on Dec. 5 and Dec. 9.",
+      "source": "Club of Mozambique; Jornal Notícias; The Rio Times; Zitamar News; E-Global; Barnabas Aid; Aid to the Church in Need",
       "url": "https://clubofmozambique.com/news/mozambique-terrorists-attack-nipepe-district-in-niassa-again/",
       "isRecent": true,
       "region": "Africa",
@@ -848,6 +848,34 @@ const DATA = {
       "flag": "🇮🇩",
       "countryCode": "id",
       "country": "Indonesia"
+    },
+    {
+      "id": 62,
+      "date": "2026-12-14",
+      "location": "Kambau, Lubero Territory, North Kivu Province, DR Congo",
+      "title": "Islamic State militants capture and kill 12 Christians in two attacks on Kambau, Lubero",
+      "summary": "Islamic State Central Africa Province (ISCAP, also known as the Allied Democratic Forces) militants captured and killed nine Christians in the village of Kambau in Lubero Territory, North Kivu Province, on Dec. 14, and killed three more Christians in another attack on Kambau four days later, on Dec. 18, Barnabas Aid reported on Dec. 22. Terrorism Research and Analysis Consortium (TRAC) incident reports likewise list ISCA militants capturing and executing nine Christians in Kambau on Dec. 14 and three Christians near Kambau on Dec. 18, describing the Dec. 18 attack as the second ISCA attack in Kambau in recent days. Barnabas Aid also noted the earlier beheading of six Christians in Mupubo, Ituri Province, on Dec. 9, and said ISCAP has claimed the abduction of 25 Christians from Nguba, Haut-Uélé Province.",
+      "source": "Barnabas Aid; Terrorism Research and Analysis Consortium (TRAC); Chrétiens Persécutés",
+      "url": "https://www.barnabasaid.org/gb/news/nine-christians-captured-and-killed-as-drc-violence-continues/",
+      "isRecent": false,
+      "region": "Africa",
+      "flag": "🇨🇩",
+      "countryCode": "cd",
+      "country": "DR Congo"
+    },
+    {
+      "id": 63,
+      "date": "2026-12-19",
+      "location": "Duk Imnu United Methodist Church, Duk Imnu village, Mindat Township, Chin State, Myanmar",
+      "title": "Junta airstrikes destroy Duk Imnu church as members prepare for Christmas, killing two",
+      "summary": "Burmese military airstrikes hit Duk Imnu United Methodist Church and the surrounding village in Mindat Township, Chin State, on Saturday, Dec. 19, killing two church members, including the church's oldest and longest-serving elder, injuring five people, and destroying the church, its headquarters and 17 homes, the Burma Research Institute (BRI) reported on Dec. 21. About 120 church members were on the church campus preparing for Christmas, including about 60 young people and children decorating inside, when at about 1 p.m. a fighter jet dropped two 500-pound bombs that landed near the church; ten military Y-12 aircraft then bombed the village for about 30 minutes. The congregation had planned to celebrate Christmas early, on Dec. 20, fearing strikes on Christmas Day, and the bombing forced it to cancel its celebrations. Barnabas Aid (Dec. 23) reported that the military also damaged churches in the villages of Chat and Ping Ring in Mindat Township on Dec. 19 and bombed a church in Mindat town on Dec. 22. Khonumthung News (via Burma News International, Dec. 22) reported that the Dec. 19 strikes on downtown Mindat and eight nearby villages destroyed about 80 structures, including churches.",
+      "source": "Burma Research Institute; Barnabas Aid; Khonumthung News (Burma News International)",
+      "url": "https://burmari.org/2026/12/21/during-christmas-preparations-burmese-military-airstrikes-destroy-dukimnu-united-methodist-church-in-chin-state-burma-leaving-villagerswithout-christmas/",
+      "isRecent": false,
+      "region": "Asia",
+      "flag": "🇲🇲",
+      "countryCode": "mm",
+      "country": "Myanmar"
     }
   ]
 };
