@@ -1,7 +1,7 @@
 // Embedded data so the site works anywhere (no fetch of data.json needed).
 // Keep in sync with data.json.
 const DATA = {
-  "lastUpdated": "2026-12-23T16:07:51Z",
+  "lastUpdated": "2026-12-24T16:04:47Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -773,7 +773,7 @@ const DATA = {
       "summary": "Suspected Boko Haram insurgents attacked Dzurok (also spelled Dzuruk) in Michika Local Government Area of Adamawa State on Sunday, Dec. 20, killing two residents and seriously injuring four others, Daily Post Nigeria reported on Dec. 21. According to local sources cited by Daily Post, the assailants burned a Catholic church along with several residential buildings and provision shops in the first notable insurgent attack in Michika LGA in about six years. All Progressives Congress governorship candidate Ahmed Galadima Aminu and federal lawmaker Zakaria Yampa visited the community to condole with bereaved families, while Truth Nigeria issued a Dec. 21 security alert warning that Boko Haram fighters were gathering around Michika ahead of Christmas.",
       "source": "Daily Post Nigeria; Truth Nigeria",
       "url": "https://dailypost.ng/2026/12/21/suspected-insurgents-attack-dzurok-adamawa-kill-2-burn-church-houses/",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Africa",
       "flag": "🇳🇬",
       "countryCode": "ng",
@@ -787,7 +787,7 @@ const DATA = {
       "summary": "Around 40 to 50 attackers, allegedly members of the Hindu nationalist Bajrang Dal, broke through the boundary wall and entrance of a house church in Bilayatpur village in West Bengal's Hooghly district on Sunday, Dec. 20, disrupting the worship service and beating congregants with wooden and bamboo sticks, UCA News reported citing The Times of India. One worshipper, Susim Kotal, suffered serious head and arm injuries, and several women and a child were also beaten; the assailants snatched mobile phones and damaged furniture, sound equipment and vehicles before a complaint was filed at Dadpur police station with no arrests yet reported. In a separate Dec. 20 incident in neighboring Howrah district, a group entered Praise Fellowship Church near Kona during a prayer service, threatened the pastor and congregation and demanded the church close immediately before police intervened.",
       "source": "UCA News; The Times of India",
       "url": "https://www.ucanews.com/news/more-anti-christian-attacks-in-indias-west-bengal/116808",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Asia",
       "flag": "🇮🇳",
       "countryCode": "in",
@@ -815,7 +815,7 @@ const DATA = {
       "summary": "Insurgents described by police as terrorist groups surprised worshippers inside a church during a Sunday service in Manliha, Muipite administrative post, Nipepe district, in northern Mozambique's Niassa province on Dec. 20, Club of Mozambique (citing Jornal Notícias) and The Rio Times reported on Dec. 22. According to the Police of the Republic of Mozambique (PRM) Provincial Command in Niassa, the attackers held the congregation hostage, looted food from several homes, and withdrew, with Defense and Security Forces deployed to assess the situation. PRM spokesperson Nelson de Sousa said on Dec. 21 that no fatalities or abductions had been recorded by police so far. Later reports contradicted that account. Zitamar News reported on Dec. 21 that at least two people were killed and around 50 Catholic worshippers abducted, and on Dec. 22 that at least 12 people were found dead near Manlia on Monday, Dec. 21, some of them beheaded. E-Global reported that residents of Nipepe town began fleeing on Dec. 21 after the 12 bodies were discovered, and that Islamic State propaganda channels posted on Dec. 21 claiming that on Dec. 20 they had killed 12 people whom the group identified as Christians, and burned a church and 41 homes. Barnabas Aid (Dec. 23) reported that 12 Christians were beheaded, a church destroyed and 41 homes burned in Manlia. Aid to the Church in Need (Dec. 22) quoted Fr. Alverino Afonso of São João de Brito parish in Nipepe as saying three Christians praying in the chapel were surrounded and murdered, the chapel was burned, and about 50 Christians were abducted (\"We do not know if they are dead or alive\"); he warned the death toll could be higher, and Bishop Atanasio Canira of Lichinga said the number of fatalities was still uncertain. It was the second insurgent raid in Muipite administrative post in December following a Dec. 9 attack in Muluco; Fr. Alverino said chapels in Nambuaram and Muluku were destroyed in attacks on Dec. 5 and Dec. 9.",
       "source": "Club of Mozambique; Jornal Notícias; The Rio Times; Zitamar News; E-Global; Barnabas Aid; Aid to the Church in Need",
       "url": "https://clubofmozambique.com/news/mozambique-terrorists-attack-nipepe-district-in-niassa-again/",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Africa",
       "flag": "🇲🇿",
       "countryCode": "mz",
@@ -876,6 +876,62 @@ const DATA = {
       "flag": "🇲🇲",
       "countryCode": "mm",
       "country": "Myanmar"
+    },
+    {
+      "id": 64,
+      "date": "2026-12-22",
+      "location": "Barangay Rosary Heights 5, Cotabato City, Bangsamoro Autonomous Region in Muslim Mindanao, Philippines",
+      "title": "Improvised bomb explodes outside Catholic chapel during pre-Christmas Mass, killing Marine guard and wounding another",
+      "summary": "An improvised explosive device (IED) planted near a Catholic chapel along 8th Street in Barangay Rosary Heights 5, Cotabato City, exploded around 7 p.m. on Tuesday, Dec. 22, while a priest was officiating a pre-Christmas Mass inside, according to the Associated Press, Rappler, and The Philippine Star. The blast killed Private First Class Johnymar Tura, 24, and wounded Sergeant Jonathan Marquez Basinga, both of the Marine Battalion Landing Team-6 (MBLT-6), who were on duty securing the chapel; the explosion triggered panic among worshippers inside and nearby residents. Police said CCTV footage showed a suspect planting the explosive before the Marines arrived, and that the motive, explosive type, and intended target remained under investigation. Cotabato City Mayor Bruce Matabalao offered a 300,000-peso reward for information leading to the perpetrators, and BARMM Chief Minister Abdulraof Macacua condemned the bombing.",
+      "source": "Associated Press; Rappler; The Philippine Star",
+      "url": "https://www.rappler.com/philippines/mindanao/cotabato-blast-marines-ahead-christmas-2026/",
+      "isRecent": true,
+      "region": "Asia",
+      "flag": "🇵🇭",
+      "countryCode": "ph",
+      "country": "Philippines"
+    },
+    {
+      "id": 65,
+      "date": "2026-12-23",
+      "location": "St. George Greek Orthodox Church, Jdeidet Artouz al-Balad, Rural Damascus, Syria",
+      "title": "St. George Greek Orthodox Church vandalized with anti-Christian graffiti; Nativity scene damaged and Christmas tree burned",
+      "summary": "Perpetrators vandalized St. George Greek Orthodox Church in Jdeidet Artouz al-Balad, southwest of Damascus, ahead of Christmas, with the damage discovered on Wednesday, Dec. 23, according to Al Jazeera, Rudaw, and Syriac Press. Vandals spray-painted threatening sectarian slogans on the church's walls and courtyard—including messages calling Christian holidays \"idolatry,\" warning worshippers they would not enjoy the season, labeling them \"infidels\" and ousted-regime supporters, and writing \"Allahu Akbar\"—damaged the Nativity scene, and set fire to the Christmas tree and door decorations. Parish priest Fr. Youhanna Rizk told Rudaw on Dec. 24 that local security commanders expressed displeasure and stationed continuous patrols around the church, adding that Christmas and New Year celebrations would proceed without fear. Syriac Press reported that the Qatana district director visited the church and pledged accountability, and the Syrian Observatory for Human Rights condemned the incident.",
+      "source": "Al Jazeera; Rudaw; Syriac Press",
+      "url": "https://www.rudaw.net/english/categories/syria/1080757/christmas-celebrations-to-continue-without-fear-after-vandalism-at-syrian-church-priest",
+      "isRecent": true,
+      "region": "Middle East",
+      "flag": "🇸🇾",
+      "countryCode": "sy",
+      "country": "Syria"
+    },
+    {
+      "id": 66,
+      "date": "2026-12-23",
+      "location": "BMA Church, Uddhabpur, Sabang, Paschim Medinipur (West Midnapore) district, West Bengal, India",
+      "title": "Mob of about 200 disrupts Christmas celebration at Sabang church, vandalizing venue and threatening worshippers",
+      "summary": "A mob of about 200 men entered the premises of BMA Church in Uddhabpur, Sabang, West Midnapore district, around 1 p.m. on Wednesday, Dec. 23, vandalizing the Christmas celebration venue and threatening men, women, and children attending, forcing the program to be halted amid panic, Millennium Post reported on Dec. 24, citing the Bangiya Christiya Pariseba (BCP). BCP said its founder state secretary, Herod Mullick, had visited Sabang Police Station around noon to request security for the gathering, but was later obstructed from entering the church by 30 to 40 individuals and stopped by police at the scene. BCP alleged that Sabang police refused to accept a written complaint afterward, prompting the group to email its complaint to Sabang police, the Superintendent of Police, and the West Midnapore District Magistrate demanding an FIR, arrests, and security for the church.",
+      "source": "Millennium Post",
+      "url": "https://www.millenniumpost.in/bengal/church-vandalised-during-christmas-celebration-in-sabang-688102",
+      "isRecent": true,
+      "region": "Asia",
+      "flag": "🇮🇳",
+      "countryCode": "in",
+      "country": "India"
+    },
+    {
+      "id": 67,
+      "date": "2026-12-14",
+      "location": "Hawina, Lower Juba Region, Somalia",
+      "title": "19-year-old Christian convert hospitalized with knife wound after assault by Muslim relatives",
+      "summary": "A 19-year-old Christian convert from Islam, Mohammed Ahmed of Hawina in Somalia's Lower Juba Region, was hospitalized after his father summoned cousins on Dec. 14 to interrogate and assault him for refusing to renounce Christ, Morning Star News reported on Dec. 23. Ahmed, who converted on Oct. 15 and whose faith was discovered by a younger brother on Dec. 5, said his father disowned him on Dec. 14 and told him he deserved the beating and cutting as cousins physically assaulted him and inflicted a bleeding knife wound to his arm. Neighbors intervened after hearing his cries, causing the cousins to flee, and rushed the unconscious Ahmed to a local medical clinic. A Christian leader told Morning Star News that Ahmed has since been discharged from the hospital and relocated to another town for his safety.",
+      "source": "Morning Star News",
+      "url": "https://morningstarnews.org/2026/12/christian-in-somalia-hospitalized-after-muslim-relatives-assault-him/",
+      "isRecent": false,
+      "region": "Africa",
+      "flag": "🇸🇴",
+      "countryCode": "so",
+      "country": "Somalia"
     }
   ]
 };
