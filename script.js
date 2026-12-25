@@ -1,7 +1,7 @@
 // Embedded data so the site works anywhere (no fetch of data.json needed).
 // Keep in sync with data.json.
 const DATA = {
-  "lastUpdated": "2026-12-24T16:04:47Z",
+  "lastUpdated": "2026-12-25T16:01:59Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -801,7 +801,7 @@ const DATA = {
       "summary": "Armed gunmen invaded Shullum Ba'asin village, a settlement near Sagas in Fann District of Barkin Ladi Local Government Area in Plateau State, at about 10 p.m. on Monday, Dec. 21, opening fire sporadically as residents slept and killing six people, Daily Post Nigeria and Daily Trust reported. The attack occurred roughly three hours after the Berom Youth Moulders Association (BYM) issued a 6:56 p.m. security alert warning that heavily armed groups planned to strike rural communities in Mangu and Barkin Ladi LGAs that night. BYM President Dalyop Solomon Mwantiri, spokesman Rwang Tengwong, and Barkin Ladi resident Elvis Bot (speaking to Vanguard) confirmed the killings in the predominantly Christian Berom area, less than three weeks after the early-December massacres in Barkin Ladi. Plateau State Police spokesman SP Alfred Alabo said on Dec. 22 that the command had not yet received an official report and would verify with the local Divisional Police Officer.",
       "source": "Daily Post Nigeria; Daily Trust; Vanguard",
       "url": "https://dailypost.ng/2026/12/22/six-persons-killed-in-fresh-plateau-attack/",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Africa",
       "flag": "🇳🇬",
       "countryCode": "ng",
@@ -932,6 +932,34 @@ const DATA = {
       "flag": "🇸🇴",
       "countryCode": "so",
       "country": "Somalia"
+    },
+    {
+      "id": 68,
+      "date": "2026-12-24",
+      "location": "Kubutava, Hong Local Government Area (and Ghantsa, Madagali LGA), Adamawa State, Nigeria",
+      "title": "Suspected Boko Haram militants attack Christian community in Kubutava on Christmas Eve, killing two and burning homes",
+      "summary": "Suspected Boko Haram insurgents attacked the Christian community of Kubutava in Hong Local Government Area of Adamawa State at about 11:25 p.m. on Christmas Eve, Dec. 24, firing indiscriminately, killing two people, and looting and burning two shops and three residential houses before troops and local vigilantes forced them to retreat, Daily Trust and Truth Nigeria reported on Dec. 25. Reverend Manasseh Mbafe shared imagery of Kubutava burning and confirmed a heavy presence of Boko Haram fighters across Hong LGA ahead of Christmas Day. Daily Trust also reported that in a related Thursday midnight attack in Ghantsa community, Gulak ward of neighboring Madagali LGA, suspected Boko Haram militants killed four people—including local vigilante commander Buba Paul—burned residential houses, looted food items, and rustled livestock.",
+      "source": "Daily Trust; Truth Nigeria",
+      "url": "https://dailytrust.com/six-killed-houses-burnt-in-fresh-b-haram-attack-on-adamawa-communities/",
+      "isRecent": true,
+      "region": "Africa",
+      "flag": "🇳🇬",
+      "countryCode": "ng",
+      "country": "Nigeria"
+    },
+    {
+      "id": 69,
+      "date": "2026-12-24",
+      "location": "Assembly of God Church, Dhaniakhali, Hooghly district, West Bengal, India",
+      "title": "Mob barges into Hooghly church during Christmas Eve prayers, halting service for over 100 worshippers",
+      "summary": "A mob of locals and outsiders barged into the premises of the Assembly of God Church in Dhaniakhali, Hooghly district, West Bengal, on Thursday, Dec. 24, while more than 100 worshippers were praying inside, demanding that they stop prayers and Christmas celebrations, The Indian Express and Outlook India reported on Dec. 25. Pastor Sanatan Pakhira said church authorities called police, who drove the group off the premises, but the assailants threatened not to allow Christmas Day celebrations, forcing the congregation to seek police protection and cancel its Dec. 26 foundation day event. Following back-to-back disruptions in Paschim Medinipur (#66) and Hooghly, Christian groups set up an emergency control room across five West Bengal districts.",
+      "source": "The Indian Express; Outlook India",
+      "url": "https://indianexpress.com/article/cities/kolkata/bengal-some-churches-curtail-celebrations-amid-threats-11020280/",
+      "isRecent": true,
+      "region": "Asia",
+      "flag": "🇮🇳",
+      "countryCode": "in",
+      "country": "India"
     }
   ]
 };
