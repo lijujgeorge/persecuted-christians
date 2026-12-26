@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T16:01:59Z",
+  "lastUpdated": "2026-12-26T15:56:24Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -809,9 +809,9 @@
       "id": 59,
       "date": "2026-12-20",
       "location": "Manliha (also Manlia/Manlias), Muipite administrative post, Nipepe district, Niassa province, Mozambique",
-      "title": "Insurgents attack church in Nipepe, Niassa, killing Christians and abducting worshippers; 12 later reported dead",
-      "summary": "Insurgents described by police as terrorist groups surprised worshippers inside a church during a Sunday service in Manliha, Muipite administrative post, Nipepe district, in northern Mozambique's Niassa province on Dec. 20, Club of Mozambique (citing Jornal Notícias) and The Rio Times reported on Dec. 22. According to the Police of the Republic of Mozambique (PRM) Provincial Command in Niassa, the attackers held the congregation hostage, looted food from several homes, and withdrew, with Defense and Security Forces deployed to assess the situation. PRM spokesperson Nelson de Sousa said on Dec. 21 that no fatalities or abductions had been recorded by police so far. Later reports contradicted that account. Zitamar News reported on Dec. 21 that at least two people were killed and around 50 Catholic worshippers abducted, and on Dec. 22 that at least 12 people were found dead near Manlia on Monday, Dec. 21, some of them beheaded. E-Global reported that residents of Nipepe town began fleeing on Dec. 21 after the 12 bodies were discovered, and that Islamic State propaganda channels posted on Dec. 21 claiming that on Dec. 20 they had killed 12 people whom the group identified as Christians, and burned a church and 41 homes. Barnabas Aid (Dec. 23) reported that 12 Christians were beheaded, a church destroyed and 41 homes burned in Manlia. Aid to the Church in Need (Dec. 22) quoted Fr. Alverino Afonso of São João de Brito parish in Nipepe as saying three Christians praying in the chapel were surrounded and murdered, the chapel was burned, and about 50 Christians were abducted (\"We do not know if they are dead or alive\"); he warned the death toll could be higher, and Bishop Atanasio Canira of Lichinga said the number of fatalities was still uncertain. It was the second insurgent raid in Muipite administrative post in December following a Dec. 9 attack in Muluco; Fr. Alverino said chapels in Nambuaram and Muluku were destroyed in attacks on Dec. 5 and Dec. 9.",
-      "source": "Club of Mozambique; Jornal Notícias; The Rio Times; Zitamar News; E-Global; Barnabas Aid; Aid to the Church in Need",
+      "title": "Insurgents attack church in Nipepe, Niassa; archbishop says death toll reaches 32 with 700 displaced",
+      "summary": "Insurgents described by police as terrorist groups surprised worshippers inside a church during a Sunday service in Manliha, Muipite administrative post, Nipepe district, in northern Mozambique's Niassa province on Dec. 20, Club of Mozambique (citing Jornal Notícias) and The Rio Times reported on Dec. 22. According to the Police of the Republic of Mozambique (PRM) Provincial Command in Niassa, the attackers held the congregation hostage, looted food from several homes, and withdrew, with Defense and Security Forces deployed to assess the situation. PRM spokesperson Nelson de Sousa said on Dec. 21 that no fatalities or abductions had been recorded by police so far. Later reports contradicted that account. Zitamar News reported on Dec. 21 that at least two people were killed and around 50 Catholic worshippers abducted, and on Dec. 22 that at least 12 people were found dead near Manlia on Monday, Dec. 21, some of them beheaded. E-Global reported that residents of Nipepe town began fleeing on Dec. 21 after the 12 bodies were discovered, and that Islamic State propaganda channels posted on Dec. 21 claiming that on Dec. 20 they had killed 12 people whom the group identified as Christians, and burned a church and 41 homes. Barnabas Aid (Dec. 23) reported that 12 Christians were beheaded, a church destroyed and 41 homes burned in Manlia. Aid to the Church in Need (Dec. 22) quoted Fr. Alverino Afonso of São João de Brito parish in Nipepe as saying three Christians praying in the chapel were surrounded and murdered, the chapel was burned, and about 50 Christians were abducted (\"We do not know if they are dead or alive\"); he warned the death toll could be higher, and Bishop Atanasio Canira of Lichinga said the number of fatalities was still uncertain. It was the second insurgent raid in Muipite administrative post in December following a Dec. 9 attack in Muluco; Fr. Alverino said chapels in Nambuaram and Muluku were destroyed in attacks on Dec. 5 and Dec. 9. On Dec. 25, Vatican News and DNE Africa (citing RFI) reported that Archbishop Inácio Saúre of Nampula, president of the Episcopal Conference of Mozambique, said after meeting Nampula's governor on Dec. 24—citing the Bishop of Lichinga—that the Dec. 20 Nipepe attack killed 32 people and displaced about 700 into Nampula's Lalaua district, calling it \"a real massacre.\" Saúre said the attackers held worshippers inside, forced them out, left the women, and took the men, with several still missing; DNE Africa noted the 32 toll had not been independently verified by police or government authorities.",
+      "source": "Club of Mozambique; Jornal Notícias; The Rio Times; Zitamar News; E-Global; Barnabas Aid; Aid to the Church in Need; Vatican News; DNE Africa",
       "url": "https://clubofmozambique.com/news/mozambique-terrorists-attack-nipepe-district-in-niassa-again/",
       "isRecent": false,
       "region": "Africa",
@@ -883,7 +883,7 @@
       "summary": "An improvised explosive device (IED) planted near a Catholic chapel along 8th Street in Barangay Rosary Heights 5, Cotabato City, exploded around 7 p.m. on Tuesday, Dec. 22, while a priest was officiating a pre-Christmas Mass inside, according to the Associated Press, Rappler, and The Philippine Star. The blast killed Private First Class Johnymar Tura, 24, and wounded Sergeant Jonathan Marquez Basinga, both of the Marine Battalion Landing Team-6 (MBLT-6), who were on duty securing the chapel; the explosion triggered panic among worshippers inside and nearby residents. Police said CCTV footage showed a suspect planting the explosive before the Marines arrived, and that the motive, explosive type, and intended target remained under investigation. Cotabato City Mayor Bruce Matabalao offered a 300,000-peso reward for information leading to the perpetrators, and BARMM Chief Minister Abdulraof Macacua condemned the bombing.",
       "source": "Associated Press; Rappler; The Philippine Star",
       "url": "https://www.rappler.com/philippines/mindanao/cotabato-blast-marines-ahead-christmas-2026/",
-      "isRecent": true,
+      "isRecent": false,
       "region": "Asia",
       "flag": "🇵🇭",
       "countryCode": "ph",
@@ -958,6 +958,34 @@
       "flag": "🇮🇳",
       "countryCode": "in",
       "country": "India"
+    },
+    {
+      "id": 70,
+      "date": "2026-12-25",
+      "location": "Dainhat (East Burdwan), Kakdwip (South 24 Parganas), and Chandrakona (West Midnapore), West Bengal, India",
+      "title": "Mobs attack Christmas Day church services in three West Bengal districts, injuring pastor and worshippers",
+      "summary": "Masked attackers armed with iron rods and bamboo sticks stormed the New Hope Ministry house church in Dainhat, near Katwa in East Burdwan district, during a Christmas Day service attended by around 25 Christians, vandalizing the premises and assaulting worshippers, The Telegraph, Millennium Post, and AsiaNews reported on Dec. 26. Pastor Nitai Pandit suffered a serious head injury and was rushed to a hospital; he told The Telegraph that Katwa police initially declined to formally acknowledge his written complaint. In a press statement cited by Millennium Post and AsiaNews, Christian groups led by Bangiya Christiya Pariseba (BCP) also reported two other Christmas Day disruptions in West Bengal: at Gangadharpur Bethel Church in Kakdwip (South 24 Parganas), where a crowd of over 50 people allegedly entered a service of more than 300 worshippers, vandalized furniture, assaulted a 10-year-old boy, abused women worshippers, damaged CCTV equipment, and took Bibles; and at Uma Lodge in Chandrakona (West Midnapore), where 30–40 people disrupted a gathering of about 200 Christians led by Pastor Rupchand Mandal with conversion accusations, after which police ordered the congregation to halt prayers and leave despite prior written notice.",
+      "source": "Millennium Post; The Telegraph (India); AsiaNews",
+      "url": "https://www.millenniumpost.in/bengal/christian-groups-allege-attacks-on-christmas-prayers-in-3-dists-688396",
+      "isRecent": true,
+      "region": "Asia",
+      "flag": "🇮🇳",
+      "countryCode": "in",
+      "country": "India"
+    },
+    {
+      "id": 71,
+      "date": "2026-12-15",
+      "location": "Kaiti, Butaleja District, Eastern Region, Uganda",
+      "title": "Muslim relatives and others beat Ugandan pastor over church construction, breaking his leg",
+      "summary": "Pastor Ahamada Hasakya, a convert from Islam who leads a house church in Kaiti, Butaleja District, was hospitalized at Ebenezer Clinic in Mbale City with a fractured right leg after his Muslim older brother, Sheikh Issa Haumba, led three young men to assault him on Dec. 15, Morning Star News reported on Dec. 26. Hasakya said he was supervising construction of a church building on family land formally allocated to him before his father's death when his brother pulled down construction poles and directed the three men to beat him with blunt objects and strike his right leg with a stone. Neighbors mobilized to rescue him after he raised an alarm. Hasakya said he fears returning home or pursuing legal action because of ongoing hostility toward his conversion and church work.",
+      "source": "Morning Star News",
+      "url": "https://morningstarnews.org/2026/12/attack-leaves-pastor-in-uganda-with-broken-leg-in-uganda/",
+      "isRecent": false,
+      "region": "Africa",
+      "flag": "🇺🇬",
+      "countryCode": "ug",
+      "country": "Uganda"
     }
   ]
 }
