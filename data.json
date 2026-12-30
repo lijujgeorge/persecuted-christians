@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T15:59:33Z",
+  "lastUpdated": "2026-12-30T16:05:23Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -1028,6 +1028,20 @@
       "flag": "🇮🇳",
       "countryCode": "in",
       "country": "India"
+    },
+    {
+      "id": 75,
+      "date": "2026-12-24",
+      "location": "Kyan Imnu Baptist Church, Kyan Imnu village, Mindat Township, Chin State, Myanmar",
+      "title": "Christmas Eve junta airstrikes destroy Kyan Imnu Baptist Church in Chin State, killing a five-year-old boy",
+      "summary": "On Christmas Eve, Dec. 24, two Burmese military fighter jets struck Kyan Imnu village in Mindat Township, Chin State, four times between about 4:15 and 4:29 p.m., destroying Kyan Imnu Baptist Church (a Chin Baptist Convention congregation), the pastor's quarters and homes, killing a five-year-old boy, injuring others and displacing all the villagers, the Burma Research Institute (BRI) reported on Dec. 28, citing three sources from two Christian denominations in the township and the Chin People's Army. BRI said military attacks left churches across Mindat town and township empty on Christmas Day. Separately, local accounts compiled by the m.CDM news service (reported by Latin Times, Dec. 27) said more than 100 bombs fell on Mindat Township on Christmas Eve and that a strike around 4:30 p.m. killed a five-year-old, wounded several civilians and damaged a church and homes. The strikes came hours before the junta's declared 36-hour Christmas ceasefire began at 6 p.m. on Dec. 24.",
+      "source": "Burma Research Institute; m.CDM via Latin Times",
+      "url": "https://burmari.org/2026/12/28/christmas-eve-airstrikes-by-burmese-military-destroy-kyan-imnu-baptist-church-kill-five-year-old-boy-in-chin-state-burma/",
+      "isRecent": false,
+      "region": "Asia",
+      "flag": "🇲🇲",
+      "countryCode": "mm",
+      "country": "Myanmar"
     }
   ]
 }
