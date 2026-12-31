@@ -1,7 +1,7 @@
 // Embedded data so the site works anywhere (no fetch of data.json needed).
 // Keep in sync with data.json.
 const DATA = {
-  "lastUpdated": "2026-12-30T16:05:23Z",
+  "lastUpdated": "2026-12-31T16:05:38Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
