@@ -35,6 +35,7 @@ REVIEWED = {
     (48, 49): "same LGA (Hong, Adamawa), 2 days apart, but distinct communities and dates: Gashala villages Dec 5-6 vs Mbalwaha Dec 8; Daily Trust Dec 9 reports Mbalwaha as a later, separate attack",
     (63, 75): "same township (Mindat, Chin State) but distinct churches and dates: Duk Imnu United Methodist Church Dec 19 vs Kyan Imnu Baptist Church Dec 24 (BRI reported each separately)",
     (56, 58): "different states and dates: Dzurok, Michika LGA, Adamawa State (Dec 20) vs Shullum Ba'asin, Barkin Ladi LGA, Plateau State (Dec 21)",
+    (72, 77): "different districts and dates: Zenbaba, Shirka (Dec. 24) vs Habro and Guba Koricha churches (Dec. 28-29)",
 }
 path = sys.argv[1] if len(sys.argv) > 1 else 'data.json'
 inc = json.load(open(path))['incidents']

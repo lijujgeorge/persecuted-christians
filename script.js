@@ -1,7 +1,7 @@
 // Embedded data so the site works anywhere (no fetch of data.json needed).
 // Keep in sync with data.json.
 const DATA = {
-  "lastUpdated": "2026-12-31T16:05:38Z",
+  "lastUpdated": "2027-01-01T16:10:30Z",
   "stats": {
     "christiansFacingPersecution": "388 million+",
     "killedInReportingPeriod": 4849,
@@ -1044,6 +1044,34 @@ const DATA = {
       "flag": "🇲🇲",
       "countryCode": "mm",
       "country": "Myanmar"
+    },
+    {
+      "id": 76,
+      "date": "2026-12-25",
+      "location": "Iki-Iki Town Council, Budaka District, Eastern Region, Uganda",
+      "title": "Muslim brothers severely beat 26-year-old Ugandan convert after he becomes Christian at Christmas service",
+      "summary": "On Christmas Day, Dec. 25, three Muslim brothers beat Latifu Kivuga, 26, with sticks at the family homestead in Iki-Iki Town Council, Budaka District, after he put his faith in Christ at a Christmas church service, Morning Star News reported on Dec. 31. Kivuga, who said his elder brother demanded to know why he had attended a Christian church, suffered multiple facial injuries that put his sight at risk and fractures to his left hand and right leg. Christians passing nearby rescued him and took him to a clinic in Mbale, where a church member visited him the following day.",
+      "source": "Morning Star News",
+      "url": "https://morningstarnews.org/2026/12/christian-beaten-for-converting-at-christmas-service-in-uganda/",
+      "isRecent": false,
+      "region": "Africa",
+      "flag": "🇺🇬",
+      "countryCode": "ug",
+      "country": "Uganda"
+    },
+    {
+      "id": 77,
+      "date": "2026-12-28",
+      "location": "Bube Kidane Mihret Church, Habro woreda, and Guba Koricha Kidus Giorgis Church, Guba Koricha woreda, East Oromia Zone, Ethiopia",
+      "title": "Gunmen attack two Orthodox churches in Oromia, killing church guard and abducting church workers",
+      "summary": "Armed men attacked two Orthodox church compounds in Ethiopia's Oromia Region on Dec. 28-29, according to BBC Amharic reporting published on Dec. 30 and relayed by Borkena (Dec. 31) and Mereja (Jan. 1), citing four residents and a leader of the Orthodox church's West Hararghe diocese. In an overnight attack reported for Dec. 28, gunmen abducted three church workers, including the church administrator, and other residents from Bube Kidane Mihret Church in Habro woreda. Early on Dec. 29, gunmen entered Guba Koricha Kidus Giorgis Church in the Number Three area, killed church guard Ato Demerew and abducted a church worker. Two other people were killed in the wider attacks: an elderly man who was abducted and later killed, and a truck driver whose vehicle the attackers apparently mistook for one carrying soldiers; the driver's assistant was wounded. The number of abductees, who included a 14-year-old girl, remains unknown. Residents attributed the attacks to fighters operating under the name of the Oromo Liberation Army; neither the group nor the regional government had commented. Residents said similar attacks are driven largely by ransom demands and that most captives are Christians, although Muslims have also been abducted and killed.",
+      "source": "BBC Amharic via Mereja; Borkena (citing BBC Amharic)",
+      "url": "https://mereja.com/index/841046",
+      "isRecent": true,
+      "region": "Africa",
+      "flag": "🇪🇹",
+      "countryCode": "et",
+      "country": "Ethiopia"
     }
   ]
 };
